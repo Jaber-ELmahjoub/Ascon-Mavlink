@@ -28,3 +28,4 @@ o_*/
 *.pcapng
 sizes.txt
 __pycache__/
+benchmarks/stm32f407/build/
