@@ -2,8 +2,10 @@
    Ascon-MAVLink -- per-mission session-key establishment (handshake.c)
    ProVerif model (Dolev-Yao attacker on the public channel c)
 
-     G -> V : N_G, E_G, Sign(sk_G, (N_G, E_G))
-     V -> G : N_V, E_V, Sign(sk_V, TH)       TH = (N_G, E_G, N_V, E_V)
+     G -> V : N_G, E_G                                     (M1)
+     V -> G : N_V, E_V, Sign(sk_V, ("V", TH))              (M2)
+     G -> V : Sign(sk_G, ("G", TH))                        (M3)
+              TH = (N_G, E_G, N_V, E_V)
      both   : ss = DH(E_peer, e_own)
               K_up || K_down || SID = Ascon-XOF128(ss || TH)
      G -> V : first uplink AEAD frame under K_up   (key confirmation)
@@ -13,6 +15,9 @@
    ====================================================================== *)
 
 free c: channel.
+
+const labG: bitstring [data].
+const labV: bitstring [data].
 
 type skey.
 type pkey.
@@ -47,7 +52,7 @@ free payloadUp: bitstring [private].       (* uplink MAVLink payload       *)
 free payloadDown: bitstring [private].     (* downlink MAVLink payload     *)
 
 (* ---------- events ---------- *)
-event GroundStart(pkey, pkey, nonce, G).
+event VehicleStart(pkey, pkey, nonce, G, nonce, G).
 event GroundAccept(pkey, pkey, nonce, G, nonce, G).
 event VehicleAccept(pkey, pkey, nonce, G, nonce, G).
 event VehicleConfirm(pkey, pkey, nonce, G, nonce, G).
@@ -63,17 +68,18 @@ query attacker(payloadDown).
 (* Q3  Vehicle authenticated to ground: every ground session that accepts
        matches a distinct vehicle session with the same transcript. *)
 query a: pkey, b: pkey, x: nonce, gx: G, y: nonce, gy: G;
-  inj-event(GroundAccept(a, b, x, gx, y, gy)) ==> inj-event(VehicleAccept(a, b, x, gx, y, gy)).
+  inj-event(GroundAccept(a, b, x, gx, y, gy)) ==> inj-event(VehicleStart(a, b, x, gx, y, gy)).
 
-(* Q4  Ground authenticated to vehicle at handshake level (non-injective):
-       M1 always originates from the genuine ground side. *)
+(* Q4  Ground authenticated to vehicle (non-injective agreement on the
+       full transcript). *)
 query a: pkey, b: pkey, x: nonce, gx: G, y: nonce, gy: G;
-  event(VehicleAccept(a, b, x, gx, y, gy)) ==> event(GroundStart(a, b, x, gx)).
+  event(VehicleAccept(a, b, x, gx, y, gy)) ==> event(GroundAccept(a, b, x, gx, y, gy)).
 
-(* Q5  Same, injective. EXPECTED TO FAIL: M1 is not bound to a
-       vehicle-chosen value, so a recorded M1 can be replayed. *)
+(* Q5  Same, injective: each vehicle session corresponds to a distinct
+       ground session. Holds because sig_G covers the vehicle's fresh N_V,
+       so recorded M1/M3 messages cannot be replayed into a new session. *)
 query a: pkey, b: pkey, x: nonce, gx: G, y: nonce, gy: G;
-  inj-event(VehicleAccept(a, b, x, gx, y, gy)) ==> inj-event(GroundStart(a, b, x, gx)).
+  inj-event(VehicleAccept(a, b, x, gx, y, gy)) ==> inj-event(GroundAccept(a, b, x, gx, y, gy)).
 
 (* Q6  Key confirmation: once the vehicle has verified the first uplink
        frame, a distinct ground session holds the same transcript. *)
@@ -90,15 +96,15 @@ let Ground(skG: skey, pkV: pkey) =
   new eG: exponent;
   new nG: nonce;
   let EG = exp(g, eG) in
-  event GroundStart(pk(skG), pkV, nG, EG);
-  out(c, (nG, EG, sign((nG, EG), skG)));
-  in(c, (nV: nonce, EV: G, sV: bitstring));
+  out(c, (nG, EG));                                         (* M1 *)
+  in(c, (nV: nonce, EV: G, sV: bitstring));                 (* M2 *)
   let TH = (nG, EG, nV, EV) in
-  if verify(sV, TH, pkV) = true then
+  if verify(sV, (labV, TH), pkV) = true then
+  event GroundAccept(pk(skG), pkV, nG, EG, nV, EV);
+  out(c, sign((labG, TH), skG));                            (* M3 *)
   let ss = exp(EV, eG) in
   let ku = kup(ss, TH) in
   let kd = kdown(ss, TH) in
-  event GroundAccept(pk(skG), pkV, nG, EG, nV, EV);
   new ctrU: bitstring;
   out(c, (ctrU, aenc(payloadUp, ku, ctrU, hdr)));
   in(c, (ctrD: bitstring, ctD: bitstring));
@@ -106,14 +112,16 @@ let Ground(skG: skey, pkV: pkey) =
   event GroundConfirm(pk(skG), pkV, nG, EG, nV, EV).
 
 let Vehicle(skV: skey, pkG: pkey) =
-  in(c, (nG: nonce, EG: G, sG: bitstring));
-  if verify(sG, (nG, EG), pkG) = true then
+  in(c, (nG: nonce, EG: G));                                (* M1 *)
   new eV: exponent;
   new nV: nonce;
   let EV = exp(g, eV) in
   let TH = (nG, EG, nV, EV) in
+  event VehicleStart(pkG, pk(skV), nG, EG, nV, EV);
+  out(c, (nV, EV, sign((labV, TH), skV)));                  (* M2 *)
+  in(c, sG: bitstring);                                     (* M3 *)
+  if verify(sG, (labG, TH), pkG) = true then
   event VehicleAccept(pkG, pk(skV), nG, EG, nV, EV);
-  out(c, (nV, EV, sign(TH, skV)));
   let ss = exp(EG, eV) in
   let ku = kup(ss, TH) in
   let kd = kdown(ss, TH) in

@@ -1,9 +1,220 @@
-# proverif ascon_mavlink_handshake.pv | grep RESULT   (ProVerif 2.05, 0.15 s)
+Linear part:
+exp(exp(g,x),y) = exp(exp(g,y),x)
+Completing equations...
+Completed equations:
+exp(exp(g,x),y) = exp(exp(g,y),x)
+Convergent part: No equation.
+Process 0 (that is, the initial process):
+{1}new skG: skey;
+{2}new skV: skey;
+{3}out(c, pk(skG));
+{4}out(c, pk(skV));
+(
+    {5}!
+    {6}let skG_1: skey = skG in
+    {7}let pkV: pkey = pk(skV) in
+    {8}new eG: exponent;
+    {9}new nG: nonce;
+    {10}let EG: G = exp(g,eG) in
+    {11}out(c, (nG,EG));
+    {12}in(c, (nV: nonce,EV: G,sV: bitstring));
+    {13}let TH: bitstring = (nG,EG,nV,EV) in
+    {14}if (verify(sV,(labV,TH),pkV) = true) then
+    {15}event GroundAccept(pk(skG_1),pkV,nG,EG,nV,EV);
+    {16}out(c, sign((labG,TH),skG_1));
+    {17}let ss: G = exp(EV,eG) in
+    {18}let ku: key = kup(ss,TH) in
+    {19}let kd: key = kdown(ss,TH) in
+    {20}new ctrU: bitstring;
+    {21}out(c, (ctrU,aenc(payloadUp,ku,ctrU,hdr)));
+    {22}in(c, (ctrD: bitstring,ctD: bitstring));
+    {23}let mD: bitstring = adec(ctD,kd,ctrD,hdr) in
+    {24}event GroundConfirm(pk(skG_1),pkV,nG,EG,nV,EV)
+) | (
+    {25}!
+    {26}let skV_1: skey = skV in
+    {27}let pkG: pkey = pk(skG) in
+    {28}in(c, (nG_1: nonce,EG_1: G));
+    {29}new eV: exponent;
+    {30}new nV_1: nonce;
+    {31}let EV_1: G = exp(g,eV) in
+    {32}let TH_1: bitstring = (nG_1,EG_1,nV_1,EV_1) in
+    {33}event VehicleStart(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {34}out(c, (nV_1,EV_1,sign((labV,TH_1),skV_1)));
+    {35}in(c, sG: bitstring);
+    {36}if (verify(sG,(labG,TH_1),pkG) = true) then
+    {37}event VehicleAccept(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {38}let ss_1: G = exp(EG_1,eV) in
+    {39}let ku_1: key = kup(ss_1,TH_1) in
+    {40}let kd_1: key = kdown(ss_1,TH_1) in
+    {41}in(c, (ctrU_1: bitstring,ctU: bitstring));
+    {42}let mU: bitstring = adec(ctU,ku_1,ctrU_1,hdr) in
+    {43}event VehicleConfirm(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {44}new ctrD_1: bitstring;
+    {45}out(c, (ctrD_1,aenc(payloadDown,kd_1,ctrD_1,hdr)))
+) | (
+    {46}phase 1;
+    {47}out(c, (skG,skV))
+)
+
+--  Process 1 (that is, process 0, with let moved downwards):
+{1}new skG: skey;
+{2}new skV: skey;
+{3}out(c, pk(skG));
+{4}out(c, pk(skV));
+(
+    {5}!
+    {8}new eG: exponent;
+    {9}new nG: nonce;
+    {10}let EG: G = exp(g,eG) in
+    {11}out(c, (nG,EG));
+    {12}in(c, (nV: nonce,EV: G,sV: bitstring));
+    {13}let TH: bitstring = (nG,EG,nV,EV) in
+    {7}let pkV: pkey = pk(skV) in
+    {14}if (verify(sV,(labV,TH),pkV) = true) then
+    {6}let skG_1: skey = skG in
+    {15}event GroundAccept(pk(skG_1),pkV,nG,EG,nV,EV);
+    {16}out(c, sign((labG,TH),skG_1));
+    {20}new ctrU: bitstring;
+    {17}let ss: G = exp(EV,eG) in
+    {18}let ku: key = kup(ss,TH) in
+    {21}out(c, (ctrU,aenc(payloadUp,ku,ctrU,hdr)));
+    {22}in(c, (ctrD: bitstring,ctD: bitstring));
+    {19}let kd: key = kdown(ss,TH) in
+    {23}let mD: bitstring = adec(ctD,kd,ctrD,hdr) in
+    {24}event GroundConfirm(pk(skG_1),pkV,nG,EG,nV,EV)
+) | (
+    {25}!
+    {28}in(c, (nG_1: nonce,EG_1: G));
+    {29}new eV: exponent;
+    {30}new nV_1: nonce;
+    {31}let EV_1: G = exp(g,eV) in
+    {27}let pkG: pkey = pk(skG) in
+    {26}let skV_1: skey = skV in
+    {33}event VehicleStart(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {32}let TH_1: bitstring = (nG_1,EG_1,nV_1,EV_1) in
+    {34}out(c, (nV_1,EV_1,sign((labV,TH_1),skV_1)));
+    {35}in(c, sG: bitstring);
+    {36}if (verify(sG,(labG,TH_1),pkG) = true) then
+    {37}event VehicleAccept(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {41}in(c, (ctrU_1: bitstring,ctU: bitstring));
+    {38}let ss_1: G = exp(EG_1,eV) in
+    {39}let ku_1: key = kup(ss_1,TH_1) in
+    {42}let mU: bitstring = adec(ctU,ku_1,ctrU_1,hdr) in
+    {43}event VehicleConfirm(pkG,pk(skV_1),nG_1,EG_1,nV_1,EV_1);
+    {44}new ctrD_1: bitstring;
+    {40}let kd_1: key = kdown(ss_1,TH_1) in
+    {45}out(c, (ctrD_1,aenc(payloadDown,kd_1,ctrD_1,hdr)))
+) | (
+    {46}phase 1;
+    {47}out(c, (skG,skV))
+)
+
+-- Query not attacker_p1(payloadUp[]) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 135 rules (59 with conclusion selected). Queue: 16 rules.
+Starting query not attacker_p1(payloadUp[])
 RESULT not attacker_p1(payloadUp[]) is true.
+-- Query not attacker_p1(payloadDown[]) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 135 rules (59 with conclusion selected). Queue: 16 rules.
+Starting query not attacker_p1(payloadDown[])
 RESULT not attacker_p1(payloadDown[]) is true.
-RESULT inj-event(GroundAccept(a,b,x,gx,y,gy)) ==> inj-event(VehicleAccept(a,b,x,gx,y,gy)) is true.
-RESULT event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundStart(a,b,x,gx)) is true.
-RESULT inj-event(VehicleAccept(a,b,x,gx,y,gy)) ==> inj-event(GroundStart(a,b,x,gx)) is false.
-RESULT (but event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundStart(a,b,x,gx)) is true.)
+-- Query inj-event(GroundAccept(a,b,x,gx,y,gy)) ==> inj-event(VehicleStart(a,b,x,gx,y,gy)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 132 rules (60 with conclusion selected). Queue: 18 rules.
+Starting query inj-event(GroundAccept(a,b,x,gx,y,gy)) ==> inj-event(VehicleStart(a,b,x,gx,y,gy))
+goal reachable: b-inj-event(VehicleStart(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ33_1) -> inj-event(GroundAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ15_1)
+The hypothesis occurs strictly before the conclusion.
+Abbreviations:
+nG_2 = nG[!1 = @sid]
+eG_1 = eG[!1 = @sid]
+nV_2 = nV_1[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+eV_1 = eV[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+@occ15_1 = @occ15[sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
+@occ33_1 = @occ33[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+RESULT inj-event(GroundAccept(a,b,x,gx,y,gy)) ==> inj-event(VehicleStart(a,b,x,gx,y,gy)) is true.
+-- Query event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundAccept(a,b,x,gx,y,gy)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 133 rules (59 with conclusion selected). Queue: 21 rules.
+Starting query event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundAccept(a,b,x,gx,y,gy))
+goal reachable: b-event(GroundAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))) -> event(VehicleAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)))
+Abbreviations:
+nG_2 = nG[!1 = @sid]
+eG_1 = eG[!1 = @sid]
+nV_2 = nV_1[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+eV_1 = eV[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+RESULT event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundAccept(a,b,x,gx,y,gy)) is true.
+-- Query inj-event(VehicleAccept(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 133 rules (59 with conclusion selected). Queue: 21 rules.
+Starting query inj-event(VehicleAccept(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy))
+goal reachable: b-inj-event(GroundAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ15_2) -> inj-event(VehicleAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ37_1)
+The hypothesis occurs strictly before the conclusion.
+Abbreviations:
+nG_2 = nG[!1 = @sid]
+eG_1 = eG[!1 = @sid]
+nV_2 = nV_1[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+eV_1 = eV[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+@occ37_1 = @occ37[sG = sign((labG,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skG[]),EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+@occ15_2 = @occ15_1[sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
+RESULT inj-event(VehicleAccept(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) is true.
+-- Query inj-event(VehicleConfirm(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 140 rules (59 with conclusion selected). Queue: 28 rules.
+Starting query inj-event(VehicleConfirm(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy))
+goal reachable: b-inj-event(GroundAccept(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ15_3) -> inj-event(VehicleConfirm(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ43_1)
+The hypothesis occurs strictly before the conclusion.
+Abbreviations:
+nG_2 = nG[!1 = @sid]
+eG_1 = eG[!1 = @sid]
+nV_2 = nV_1[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+eV_1 = eV[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+ctrU_2 = ctrU[sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
+@occ43_1 = @occ43[ctU = aenc(payloadUp[],kup(exp(exp(g,eV_1),eG_1),(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),ctrU_2,hdr[]),ctrU_1 = ctrU_2,sG = sign((labG,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skG[]),EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+@occ15_3 = @occ15_2[sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
 RESULT inj-event(VehicleConfirm(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) is true.
+-- Query inj-event(GroundConfirm(a,b,x,gx,y,gy)) ==> inj-event(VehicleConfirm(a,b,x,gx,y,gy)) in process 1.
+Translating the process into Horn clauses...
+Completing...
+200 rules inserted. Base: 138 rules (59 with conclusion selected). Queue: 22 rules.
+400 rules inserted. Base: 228 rules (65 with conclusion selected). Queue: 9 rules.
+Starting query inj-event(GroundConfirm(a,b,x,gx,y,gy)) ==> inj-event(VehicleConfirm(a,b,x,gx,y,gy))
+goal reachable: b-inj-event(VehicleConfirm(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ43_2) -> inj-event(GroundConfirm(pk(skG[]),pk(skV[]),nG_2,exp(g,eG_1),nV_2,exp(g,eV_1)),@occ24_1)
+The hypothesis occurs strictly before the conclusion.
+Abbreviations:
+nG_2 = nG[!1 = @sid]
+eG_1 = eG[!1 = @sid]
+nV_2 = nV_1[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+eV_1 = eV[EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+ctrU_2 = ctrU[sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
+ctrD_2 = ctrD_1[ctU = aenc(payloadUp[],kup(exp(exp(g,eV_1),eG_1),(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),ctrU_2,hdr[]),ctrU_1 = ctrU_2,sG = sign((labG,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skG[]),EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
+@occ24_1 = @occ24[ctD = aenc(payloadDown[],kdown(exp(exp(g,eV_1),eG_1),(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),ctrD_2,hdr[]),ctrD = ctrD_2,sV = sign((labV,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skV[]),EV = exp(g,eV_1),nV = nV_2,!1 = @sid]
+@occ43_2 = @occ43_1[ctU = aenc(payloadUp[],kup(exp(exp(g,eV_1),eG_1),(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),ctrU_2,hdr[]),ctrU_1 = ctrU_2,sG = sign((labG,(nG_2,exp(g,eG_1),nV_2,exp(g,eV_1))),skG[]),EG_1 = exp(g,eG_1),nG_1 = nG_2,!1 = @sid_1]
 RESULT inj-event(GroundConfirm(a,b,x,gx,y,gy)) ==> inj-event(VehicleConfirm(a,b,x,gx,y,gy)) is true.
+
+--------------------------------------------------------------
+Verification summary:
+
+Query not attacker_p1(payloadUp[]) is true.
+
+Query not attacker_p1(payloadDown[]) is true.
+
+Query inj-event(GroundAccept(a,b,x,gx,y,gy)) ==> inj-event(VehicleStart(a,b,x,gx,y,gy)) is true.
+
+Query event(VehicleAccept(a,b,x,gx,y,gy)) ==> event(GroundAccept(a,b,x,gx,y,gy)) is true.
+
+Query inj-event(VehicleAccept(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) is true.
+
+Query inj-event(VehicleConfirm(a,b,x,gx,y,gy)) ==> inj-event(GroundAccept(a,b,x,gx,y,gy)) is true.
+
+Query inj-event(GroundConfirm(a,b,x,gx,y,gy)) ==> inj-event(VehicleConfirm(a,b,x,gx,y,gy)) is true.
+
+--------------------------------------------------------------
+

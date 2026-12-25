@@ -1,0 +1,1256 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+                              /tmp/cc10kxaA.o (__aeabi_dmul)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                              /tmp/cc10kxaA.o (__aeabi_dsub)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+                              /tmp/cc10kxaA.o (__aeabi_ddiv)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+                              /tmp/cc10kxaA.o (__aeabi_dcmplt)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+                              /tmp/cc10kxaA.o (__aeabi_d2uiz)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+                              /tmp/ccyEWqW8.o (__aeabi_uldivmod)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+                              /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+                              /tmp/ccV3kxCb.o (strcmp)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+                              /tmp/ccbozCzh.o (memcpy)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+                              /tmp/ccbozCzh.o (memset)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+                              /tmp/ccIwS5eJ.o (calloc)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+                              /tmp/cc3lyA4U.o (free)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o) (malloc)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o) (errno)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o) (__retarget_lock_acquire_recursive)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+                              /tmp/cc10kxaA.o (memcmp)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o) (sbrk)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o) (__aeabi_read_tp)
+/usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+                              /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o) (__tls)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccbozCzh.o
+ .data          0x00000000        0x0 /tmp/ccbozCzh.o
+ .bss           0x00000000        0x0 /tmp/ccbozCzh.o
+ .text          0x00000000        0x0 /tmp/cc10kxaA.o
+ .data          0x00000000        0x0 /tmp/cc10kxaA.o
+ .bss           0x00000000        0x0 /tmp/cc10kxaA.o
+ .text          0x00000000        0x0 /tmp/ccApjHYQ.o
+ .data          0x00000000        0x0 /tmp/ccApjHYQ.o
+ .bss           0x00000000        0x0 /tmp/ccApjHYQ.o
+ .text          0x00000000        0x0 /tmp/ccDMH2Pu.o
+ .data          0x00000000        0x0 /tmp/ccDMH2Pu.o
+ .bss           0x00000000        0x0 /tmp/ccDMH2Pu.o
+ .text          0x00000000        0x0 /tmp/ccfr83mX.o
+ .data          0x00000000        0x0 /tmp/ccfr83mX.o
+ .bss           0x00000000        0x0 /tmp/ccfr83mX.o
+ .text          0x00000000        0x0 /tmp/cc2AXJIJ.o
+ .data          0x00000000        0x0 /tmp/cc2AXJIJ.o
+ .bss           0x00000000        0x0 /tmp/cc2AXJIJ.o
+ .text          0x00000000        0x0 build/opt32_lowsize/xof.o
+ .data          0x00000000        0x0 build/opt32_lowsize/xof.o
+ .bss           0x00000000        0x0 build/opt32_lowsize/xof.o
+ .text          0x00000000        0x0 /tmp/ccyEWqW8.o
+ .data          0x00000000        0x0 /tmp/ccyEWqW8.o
+ .bss           0x00000000        0x0 /tmp/ccyEWqW8.o
+ .text.chacha20_rounds
+                0x00000000      0x20c /tmp/ccyEWqW8.o
+ .text.poly_blocks
+                0x00000000      0x2f4 /tmp/ccyEWqW8.o
+ .text.blake2b_compress
+                0x00000000     0x3eb0 /tmp/ccyEWqW8.o
+ .text.g_rounds
+                0x00000000      0xdc0 /tmp/ccyEWqW8.o
+ .text.add_xl   0x00000000       0x30 /tmp/ccyEWqW8.o
+ .text.crypto_poly1305_update.part.0
+                0x00000000       0x8c /tmp/ccyEWqW8.o
+ .text.redc     0x00000000       0xd0 /tmp/ccyEWqW8.o
+ .text.load64_le_buf
+                0x00000000       0x1c /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_update.part.0
+                0x00000000      0x1b0 /tmp/ccyEWqW8.o
+ .text.x16      0x00000000       0x30 /tmp/ccyEWqW8.o
+ .text.crypto_verify16
+                0x00000000       0x10 /tmp/ccyEWqW8.o
+ .text.crypto_verify32
+                0x00000000       0x2c /tmp/ccyEWqW8.o
+ .text.crypto_verify64
+                0x00000000       0x60 /tmp/ccyEWqW8.o
+ .rodata.crypto_chacha20_h.str1.4
+                0x00000000       0x11 /tmp/ccyEWqW8.o
+ .text.crypto_chacha20_h
+                0x00000000       0x90 /tmp/ccyEWqW8.o
+ .text.crypto_chacha20_djb
+                0x00000000      0x18c /tmp/ccyEWqW8.o
+ .text.crypto_chacha20_ietf
+                0x00000000       0x1c /tmp/ccyEWqW8.o
+ .text.crypto_chacha20_x
+                0x00000000       0x44 /tmp/ccyEWqW8.o
+ .text.crypto_poly1305_init
+                0x00000000       0x5c /tmp/ccyEWqW8.o
+ .text.crypto_poly1305_update
+                0x00000000        0x8 /tmp/ccyEWqW8.o
+ .text.crypto_poly1305_final
+                0x00000000       0x9c /tmp/ccyEWqW8.o
+ .text.lock_auth
+                0x00000000       0x70 /tmp/ccyEWqW8.o
+ .text.crypto_poly1305
+                0x00000000       0x28 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_keyed_init
+                0x00000000       0xc0 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_init
+                0x00000000       0x74 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_update
+                0x00000000        0x8 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_final
+                0x00000000       0xb4 /tmp/ccyEWqW8.o
+ .text.hash_reduce.constprop.0
+                0x00000000       0xd4 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b_keyed
+                0x00000000       0x28 /tmp/ccyEWqW8.o
+ .text.crypto_blake2b
+                0x00000000       0x88 /tmp/ccyEWqW8.o
+ .text.crypto_argon2_init
+                0x00000000      0x3d8 /tmp/ccyEWqW8.o
+ .text.crypto_argon2_segment
+                0x00000000      0x364 /tmp/ccyEWqW8.o
+ .text.crypto_argon2_final
+                0x00000000      0x2a4 /tmp/ccyEWqW8.o
+ .text.crypto_argon2
+                0x00000000       0x84 /tmp/ccyEWqW8.o
+ .text.crypto_x25519_public_key_small
+                0x00000000       0x70 /tmp/ccyEWqW8.o
+ .text.crypto_eddsa_key_pair
+                0x00000000      0x10c /tmp/ccyEWqW8.o
+ .text.crypto_eddsa_sign
+                0x00000000      0x10c /tmp/ccyEWqW8.o
+ .text.crypto_eddsa_check
+                0x00000000       0x28 /tmp/ccyEWqW8.o
+ .text.crypto_eddsa_to_x25519
+                0x00000000       0x80 /tmp/ccyEWqW8.o
+ .text.crypto_x25519_to_eddsa
+                0x00000000       0x84 /tmp/ccyEWqW8.o
+ .text.crypto_x25519_dirty_small
+                0x00000000       0x7c /tmp/ccyEWqW8.o
+ .text.crypto_x25519_dirty_fast
+                0x00000000        0x8 /tmp/ccyEWqW8.o
+ .text.crypto_elligator_map
+                0x00000000      0x15c /tmp/ccyEWqW8.o
+ .text.crypto_elligator_rev
+                0x00000000       0xf4 /tmp/ccyEWqW8.o
+ .text.crypto_elligator_key_pair
+                0x00000000       0xdc /tmp/ccyEWqW8.o
+ .text.crypto_x25519_inverse
+                0x00000000      0x188 /tmp/ccyEWqW8.o
+ .text.crypto_aead_init_x
+                0x00000000       0x30 /tmp/ccyEWqW8.o
+ .text.crypto_aead_init_djb
+                0x00000000       0x3c /tmp/ccyEWqW8.o
+ .text.crypto_aead_init_ietf
+                0x00000000       0x3c /tmp/ccyEWqW8.o
+ .text.crypto_aead_write
+                0x00000000       0x88 /tmp/ccyEWqW8.o
+ .text.crypto_aead_read
+                0x00000000       0xb0 /tmp/ccyEWqW8.o
+ .text.crypto_aead_lock
+                0x00000000       0x50 /tmp/ccyEWqW8.o
+ .text.crypto_aead_unlock
+                0x00000000       0x50 /tmp/ccyEWqW8.o
+ .rodata.k.0    0x00000000       0x20 /tmp/ccyEWqW8.o
+ .rodata.Lm2.1  0x00000000       0x20 /tmp/ccyEWqW8.o
+ .rodata.dirty_base_point.2
+                0x00000000       0x20 /tmp/ccyEWqW8.o
+ .rodata.base_point.6
+                0x00000000       0x20 /tmp/ccyEWqW8.o
+ .rodata.A      0x00000000       0x28 /tmp/ccyEWqW8.o
+ .rodata.A2     0x00000000       0x28 /tmp/ccyEWqW8.o
+ .rodata.ufactor
+                0x00000000       0x28 /tmp/ccyEWqW8.o
+ .rodata.crypto_argon2_no_extras
+                0x00000000       0x10 /tmp/ccyEWqW8.o
+ .rodata.iv     0x00000000       0x40 /tmp/ccyEWqW8.o
+ .rodata.zero   0x00000000       0x80 /tmp/ccyEWqW8.o
+ .rodata        0x00000000       0x20 /tmp/ccyEWqW8.o
+ .text          0x00000000        0x0 /tmp/ccqlFV3Z.o
+ .data          0x00000000        0x0 /tmp/ccqlFV3Z.o
+ .bss           0x00000000        0x0 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_init
+                0x00000000       0xb0 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_update
+                0x00000000        0x8 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512
+                0x00000000       0xd0 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hmac_init
+                0x00000000      0x178 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hmac_update
+                0x00000000        0xc /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hmac_final
+                0x00000000       0xf8 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hmac
+                0x00000000       0x28 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hkdf_expand
+                0x00000000       0xa8 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_hkdf
+                0x00000000       0x4c /tmp/ccqlFV3Z.o
+ .text.crypto_ed25519_ph_sign
+                0x00000000       0x1c /tmp/ccqlFV3Z.o
+ .text.crypto_ed25519_ph_check
+                0x00000000       0xfc /tmp/ccqlFV3Z.o
+ .rodata.domain
+                0x00000000       0x22 /tmp/ccqlFV3Z.o
+ .text          0x00000000        0x0 /tmp/ccsUuLhD.o
+ .data          0x00000000        0x0 /tmp/ccsUuLhD.o
+ .bss           0x00000000        0x0 /tmp/ccsUuLhD.o
+ .text          0x00000000        0x0 /tmp/ccgE0LKH.o
+ .data          0x00000000        0x0 /tmp/ccgE0LKH.o
+ .bss           0x00000000        0x0 /tmp/ccgE0LKH.o
+ .text          0x00000000        0x0 /tmp/ccwiSQLE.o
+ .data          0x00000000        0x0 /tmp/ccwiSQLE.o
+ .bss           0x00000000        0x0 /tmp/ccwiSQLE.o
+ .text.mbedtls_chacha20_crypt
+                0x00000000       0xa0 /tmp/ccwiSQLE.o
+ .text          0x00000000        0x0 /tmp/ccNg7LeB.o
+ .data          0x00000000        0x0 /tmp/ccNg7LeB.o
+ .bss           0x00000000        0x0 /tmp/ccNg7LeB.o
+ .text.mbedtls_poly1305_mac
+                0x00000000       0x88 /tmp/ccNg7LeB.o
+ .text          0x00000000        0x0 /tmp/ccvqpryw.o
+ .data          0x00000000        0x0 /tmp/ccvqpryw.o
+ .bss           0x00000000        0x0 /tmp/ccvqpryw.o
+ .text.mbedtls_chachapoly_update_aad
+                0x00000000       0x34 /tmp/ccvqpryw.o
+ .text          0x00000000        0x0 /tmp/cc3lyA4U.o
+ .data          0x00000000        0x0 /tmp/cc3lyA4U.o
+ .bss           0x00000000        0x0 /tmp/cc3lyA4U.o
+ .text.mbedtls_zeroize_and_free
+                0x00000000       0x20 /tmp/cc3lyA4U.o
+ .text          0x00000000        0x0 /tmp/ccV3kxCb.o
+ .data          0x00000000        0x0 /tmp/ccV3kxCb.o
+ .bss           0x00000000        0x0 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_list
+                0x00000000       0x34 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_info_from_type
+                0x00000000       0x24 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_info_from_string
+                0x00000000       0x2c /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_init
+                0x00000000        0x8 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_set_iv
+                0x00000000       0xa4 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_reset
+                0x00000000       0x14 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_update_ad
+                0x00000000       0x5c /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_finish
+                0x00000000       0x70 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_write_tag
+                0x00000000       0x58 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_check_tag
+                0x00000000       0xa8 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_crypt
+                0x00000000       0x50 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_auth_encrypt_ext
+                0x00000000       0xa4 /tmp/ccV3kxCb.o
+ .text.mbedtls_cipher_auth_decrypt_ext
+                0x00000000       0xb4 /tmp/ccV3kxCb.o
+ .bss.supported_init
+                0x00000000        0x4 /tmp/ccV3kxCb.o
+ .text          0x00000000        0x0 /tmp/ccIwS5eJ.o
+ .data          0x00000000        0x0 /tmp/ccIwS5eJ.o
+ .bss           0x00000000        0x0 /tmp/ccIwS5eJ.o
+ .bss.mbedtls_cipher_supported
+                0x00000000       0x24 /tmp/ccIwS5eJ.o
+ .text          0x00000000        0x0 /tmp/ccb6KEdB.o
+ .data          0x00000000        0x0 /tmp/ccb6KEdB.o
+ .bss           0x00000000        0x0 /tmp/ccb6KEdB.o
+ .text.mbedtls_ct_memcpy_if
+                0x00000000       0x78 /tmp/ccb6KEdB.o
+ .text.mbedtls_ct_memcpy_offset
+                0x00000000       0x60 /tmp/ccb6KEdB.o
+ .bss.mbedtls_ct_zero
+                0x00000000        0x4 /tmp/ccb6KEdB.o
+ .text          0x00000000      0x254 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_line    0x00000000       0xf5 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_line_str
+                0x00000000       0x99 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_info    0x00000000       0x3f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_abbrev  0x00000000       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_str     0x00000000       0xbb /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_frame   0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x00000000       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .text          0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00000000       0x4e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line_str
+                0x00000000       0x94 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x00000000       0x14 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x00000000       0xa0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000000       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_aeabi_uldivmod.o)
+ .text          0x00000000      0x2bc /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000000      0x6f5 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00000000      0x16a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_loclists
+                0x00000000      0x9e4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_rnglists
+                0x00000000       0x84 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x00000000      0x574 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_str     0x00000000      0x67f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000000       0x2e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_udivmoddi4.o)
+ .text          0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000000       0x4a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x00000000       0x98 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x00000000       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000000       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_str     0x00000000       0xc0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000000       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_dvmd_tls.o)
+ .text          0x00000000       0x14 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_line    0x00000000       0x50 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_line_str
+                0x00000000       0x43 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_info    0x00000000       0x31 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_abbrev  0x00000000       0x28 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_str     0x00000000       0x56 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .ARM.attributes
+                0x00000000       0x1c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(strcmp.S.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .bss           0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .text          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+ .data          0x00000000        0x0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+ .text._set_tls
+                0x00000000       0x14 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00100000         xr
+RAM              0x20000000         0x00020000         xrw
+CCM              0x10000000         0x00010000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccbozCzh.o
+LOAD /tmp/cc10kxaA.o
+LOAD /tmp/ccApjHYQ.o
+LOAD /tmp/ccDMH2Pu.o
+LOAD /tmp/ccfr83mX.o
+LOAD /tmp/cc2AXJIJ.o
+LOAD build/opt32_lowsize/xof.o
+LOAD /tmp/ccyEWqW8.o
+LOAD /tmp/ccqlFV3Z.o
+LOAD /tmp/ccsUuLhD.o
+LOAD /tmp/ccgE0LKH.o
+LOAD /tmp/ccwiSQLE.o
+LOAD /tmp/ccNg7LeB.o
+LOAD /tmp/ccvqpryw.o
+LOAD /tmp/cc3lyA4U.o
+LOAD /tmp/ccV3kxCb.o
+LOAD /tmp/ccIwS5eJ.o
+LOAD /tmp/ccb6KEdB.o
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a
+LOAD /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a
+END GROUP
+END GROUP
+
+.text           0x08000000     0x9974
+ *(.isr_vector)
+ .isr_vector    0x08000000       0x40 /tmp/ccbozCzh.o
+                0x08000000                vtable
+ *(.text*)
+ .text.Default_Handler
+                0x08000040        0x4 /tmp/ccbozCzh.o
+                0x08000040                Default_Handler
+ .text.Reset_Handler
+                0x08000044       0x4c /tmp/ccbozCzh.o
+                0x08000044                Reset_Handler
+ .text.ls       0x08000090       0x38 /tmp/cc10kxaA.o
+ .text.lu       0x080000c8       0x68 /tmp/cc10kxaA.o
+ .text.lend     0x08000130       0x24 /tmp/cc10kxaA.o
+ .text.nop_block
+                0x08000154      0x7d4 /tmp/cc10kxaA.o
+ .text.lf2      0x08000928       0xac /tmp/cc10kxaA.o
+ *fill*         0x080009d4        0x4 
+ .text.report   0x080009d8      0x384 /tmp/cc10kxaA.o
+ .text.startup.main
+                0x08000d5c      0xbb8 /tmp/cc10kxaA.o
+                0x08000d5c                main
+ *fill*         0x08001914        0x4 
+ .text.ascon_aead
+                0x08001918      0x148 /tmp/ccApjHYQ.o
+                0x08001918                ascon_aead
+ .text.crypto_aead_encrypt
+                0x08001a60       0x34 /tmp/ccDMH2Pu.o
+                0x08001a60                crypto_aead_encrypt
+ .text.crypto_aead_decrypt
+                0x08001a94       0x4c /tmp/ccDMH2Pu.o
+                0x08001a94                crypto_aead_decrypt
+ .text.P        0x08001ae0      0x1c8 /tmp/ccfr83mX.o
+                0x08001ae0                P
+ .text.ascon_update
+                0x08001ca8      0x17c /tmp/cc2AXJIJ.o
+                0x08001ca8                ascon_update
+ .text.ascon_xof
+                0x08001e24      0x12c build/opt32_lowsize/xof.o
+ .text.crypto_hash
+                0x08001f50       0x18 build/opt32_lowsize/xof.o
+                0x08001f50                crypto_hash
+ .text.P        0x08001f68      0x1c8 build/opt32_lowsize/xof.o
+ .text.fe_cswap
+                0x08002130       0xd8 /tmp/ccyEWqW8.o
+ .text.fe_ccopy
+                0x08002208       0x9c /tmp/ccyEWqW8.o
+ .text.fe_frombytes_mask
+                0x080022a4      0x24c /tmp/ccyEWqW8.o
+ .text.fe_tobytes
+                0x080024f0       0xd8 /tmp/ccyEWqW8.o
+ .text.fe_mul_small
+                0x080025c8      0x1ac /tmp/ccyEWqW8.o
+ .text.fe_mul   0x08002774      0x5d8 /tmp/ccyEWqW8.o
+ .text.fe_sq    0x08002d4c      0x3b8 /tmp/ccyEWqW8.o
+ .text.multiply
+                0x08003104       0x50 /tmp/ccyEWqW8.o
+ .text.ge_zero  0x08003154       0x40 /tmp/ccyEWqW8.o
+ .text.slide_step
+                0x08003194       0xec /tmp/ccyEWqW8.o
+ .text.select_lop
+                0x08003280       0x60 /tmp/ccyEWqW8.o
+ .text.remove_l
+                0x080032e0       0x5c /tmp/ccyEWqW8.o
+ .text.mod_l    0x0800333c      0x118 /tmp/ccyEWqW8.o
+ .text.fe_isequal
+                0x08003454       0x90 /tmp/ccyEWqW8.o
+ .text.invsqrt  0x080034e4      0x210 /tmp/ccyEWqW8.o
+ .text.fe_invert
+                0x080036f4       0x3c /tmp/ccyEWqW8.o
+ .text.scalarmult
+                0x08003730      0x25c /tmp/ccyEWqW8.o
+ .text.ge_cache
+                0x0800398c       0x5c /tmp/ccyEWqW8.o
+ .text.ge_frombytes_neg_vartime
+                0x080039e8       0xec /tmp/ccyEWqW8.o
+ .text.ge_double
+                0x08003ad4       0xf0 /tmp/ccyEWqW8.o
+ .text.ge_madd  0x08003bc4      0x12c /tmp/ccyEWqW8.o
+ .text.lookup_add
+                0x08003cf0      0x110 /tmp/ccyEWqW8.o
+ .text.ge_add   0x08003e00      0x12c /tmp/ccyEWqW8.o
+ .text.crypto_wipe
+                0x08003f2c       0x10 /tmp/ccyEWqW8.o
+                0x08003f2c                crypto_wipe
+ .text.crypto_eddsa_trim_scalar
+                0x08003f3c       0x2c /tmp/ccyEWqW8.o
+                0x08003f3c                crypto_eddsa_trim_scalar
+ .text.crypto_x25519
+                0x08003f68       0x6c /tmp/ccyEWqW8.o
+                0x08003f68                crypto_x25519
+ .text.crypto_eddsa_reduce
+                0x08003fd4       0x48 /tmp/ccyEWqW8.o
+                0x08003fd4                crypto_eddsa_reduce
+ .text.crypto_eddsa_mul_add
+                0x0800401c       0xb8 /tmp/ccyEWqW8.o
+                0x0800401c                crypto_eddsa_mul_add
+ .text.ge_scalarmult_base
+                0x080040d4      0x10c /tmp/ccyEWqW8.o
+ .text.x25519_dirty_fast
+                0x080041e0      0x168 /tmp/ccyEWqW8.o
+ .text.crypto_eddsa_check_equation
+                0x08004348      0x2e8 /tmp/ccyEWqW8.o
+                0x08004348                crypto_eddsa_check_equation
+ .text.crypto_eddsa_scalarbase
+                0x08004630       0x90 /tmp/ccyEWqW8.o
+                0x08004630                crypto_eddsa_scalarbase
+ .text.crypto_x25519_public_key
+                0x080046c0        0x8 /tmp/ccyEWqW8.o
+                0x080046c0                crypto_x25519_public_key
+ .text.load64_be_buf
+                0x080046c8       0x20 /tmp/ccqlFV3Z.o
+ .text.sha512_compress
+                0x080046e8      0x534 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_update.part.0
+                0x08004c1c      0x1e0 /tmp/ccqlFV3Z.o
+ .text.crypto_sha512_final
+                0x08004dfc      0x104 /tmp/ccqlFV3Z.o
+                0x08004dfc                crypto_sha512_final
+ .text.ed25519_dom_sign
+                0x08004f00      0x260 /tmp/ccqlFV3Z.o
+ .text.crypto_ed25519_key_pair
+                0x08005160      0x140 /tmp/ccqlFV3Z.o
+                0x08005160                crypto_ed25519_key_pair
+ .text.crypto_ed25519_sign
+                0x080052a0       0x18 /tmp/ccqlFV3Z.o
+                0x080052a0                crypto_ed25519_sign
+ .text.crypto_ed25519_check
+                0x080052b8       0xf8 /tmp/ccqlFV3Z.o
+                0x080052b8                crypto_ed25519_check
+ .text.aes_gen_tables
+                0x080053b0      0x224 /tmp/ccsUuLhD.o
+ .text.mbedtls_aes_init
+                0x080055d4        0xc /tmp/ccsUuLhD.o
+                0x080055d4                mbedtls_aes_init
+ .text.mbedtls_aes_free
+                0x080055e0        0xc /tmp/ccsUuLhD.o
+                0x080055e0                mbedtls_aes_free
+ .text.mbedtls_aes_setkey_enc
+                0x080055ec      0x234 /tmp/ccsUuLhD.o
+                0x080055ec                mbedtls_aes_setkey_enc
+ .text.mbedtls_aes_setkey_dec
+                0x08005820      0x12c /tmp/ccsUuLhD.o
+                0x08005820                mbedtls_aes_setkey_dec
+ .text.mbedtls_internal_aes_encrypt
+                0x0800594c      0x3a8 /tmp/ccsUuLhD.o
+                0x0800594c                mbedtls_internal_aes_encrypt
+ .text.mbedtls_internal_aes_decrypt
+                0x08005cf4      0x3b0 /tmp/ccsUuLhD.o
+                0x08005cf4                mbedtls_internal_aes_decrypt
+ .text.mbedtls_aes_crypt_ecb
+                0x080060a4       0x24 /tmp/ccsUuLhD.o
+                0x080060a4                mbedtls_aes_crypt_ecb
+ .text.gcm_mult_smalltable
+                0x080060c8      0x150 /tmp/ccgE0LKH.o
+ .text.gcm_mask
+                0x08006218      0x164 /tmp/ccgE0LKH.o
+ .text.mbedtls_gcm_init
+                0x0800637c        0xc /tmp/ccgE0LKH.o
+                0x0800637c                mbedtls_gcm_init
+ .text.mbedtls_gcm_setkey
+                0x08006388      0x19c /tmp/ccgE0LKH.o
+                0x08006388                mbedtls_gcm_setkey
+ .text.mbedtls_gcm_starts
+                0x08006524      0x150 /tmp/ccgE0LKH.o
+                0x08006524                mbedtls_gcm_starts
+ .text.mbedtls_gcm_update_ad
+                0x08006674      0x184 /tmp/ccgE0LKH.o
+                0x08006674                mbedtls_gcm_update_ad
+ .text.mbedtls_gcm_update
+                0x080067f8      0x18c /tmp/ccgE0LKH.o
+                0x080067f8                mbedtls_gcm_update
+ .text.mbedtls_gcm_finish
+                0x08006984      0x14c /tmp/ccgE0LKH.o
+                0x08006984                mbedtls_gcm_finish
+ .text.mbedtls_gcm_crypt_and_tag
+                0x08006ad0       0x54 /tmp/ccgE0LKH.o
+                0x08006ad0                mbedtls_gcm_crypt_and_tag
+ .text.mbedtls_gcm_auth_decrypt
+                0x08006b24       0x78 /tmp/ccgE0LKH.o
+                0x08006b24                mbedtls_gcm_auth_decrypt
+ .text.mbedtls_gcm_free
+                0x08006b9c       0x1c /tmp/ccgE0LKH.o
+                0x08006b9c                mbedtls_gcm_free
+ .text.chacha20_block
+                0x08006bb8      0x2cc /tmp/ccwiSQLE.o
+ .text.mbedtls_chacha20_init
+                0x08006e84       0x1c /tmp/ccwiSQLE.o
+                0x08006e84                mbedtls_chacha20_init
+ .text.mbedtls_chacha20_free
+                0x08006ea0        0xc /tmp/ccwiSQLE.o
+                0x08006ea0                mbedtls_chacha20_free
+ .text.mbedtls_chacha20_setkey
+                0x08006eac       0x4c /tmp/ccwiSQLE.o
+                0x08006eac                mbedtls_chacha20_setkey
+ .text.mbedtls_chacha20_starts
+                0x08006ef8       0x24 /tmp/ccwiSQLE.o
+                0x08006ef8                mbedtls_chacha20_starts
+ .text.mbedtls_chacha20_update
+                0x08006f1c      0x12c /tmp/ccwiSQLE.o
+                0x08006f1c                mbedtls_chacha20_update
+ .text.poly1305_process
+                0x08007048      0x1b4 /tmp/ccNg7LeB.o
+ .text.mbedtls_poly1305_init
+                0x080071fc        0x8 /tmp/ccNg7LeB.o
+                0x080071fc                mbedtls_poly1305_init
+ .text.mbedtls_poly1305_free
+                0x08007204        0xc /tmp/ccNg7LeB.o
+                0x08007204                mbedtls_poly1305_free
+ .text.mbedtls_poly1305_starts
+                0x08007210       0x50 /tmp/ccNg7LeB.o
+                0x08007210                mbedtls_poly1305_starts
+ .text.mbedtls_poly1305_update
+                0x08007260       0x94 /tmp/ccNg7LeB.o
+                0x08007260                mbedtls_poly1305_update
+ .text.mbedtls_poly1305_finish
+                0x080072f4       0xcc /tmp/ccNg7LeB.o
+                0x080072f4                mbedtls_poly1305_finish
+ .text.mbedtls_chachapoly_init
+                0x080073c0       0x28 /tmp/ccvqpryw.o
+                0x080073c0                mbedtls_chachapoly_init
+ .text.mbedtls_chachapoly_free
+                0x080073e8       0x2c /tmp/ccvqpryw.o
+                0x080073e8                mbedtls_chachapoly_free
+ .text.mbedtls_chachapoly_setkey
+                0x08007414        0x4 /tmp/ccvqpryw.o
+                0x08007414                mbedtls_chachapoly_setkey
+ .text.mbedtls_chachapoly_starts
+                0x08007418       0x68 /tmp/ccvqpryw.o
+                0x08007418                mbedtls_chachapoly_starts
+ .text.mbedtls_chachapoly_update
+                0x08007480       0xb0 /tmp/ccvqpryw.o
+                0x08007480                mbedtls_chachapoly_update
+ .text.mbedtls_chachapoly_finish
+                0x08007530       0xa8 /tmp/ccvqpryw.o
+                0x08007530                mbedtls_chachapoly_finish
+ .text.mbedtls_chachapoly_encrypt_and_tag
+                0x080075d8       0x70 /tmp/ccvqpryw.o
+                0x080075d8                mbedtls_chachapoly_encrypt_and_tag
+ .text.mbedtls_chachapoly_auth_decrypt
+                0x08007648       0x80 /tmp/ccvqpryw.o
+                0x08007648                mbedtls_chachapoly_auth_decrypt
+ .text.mbedtls_platform_zeroize
+                0x080076c8       0x18 /tmp/cc3lyA4U.o
+                0x080076c8                mbedtls_platform_zeroize
+ .text.mbedtls_cipher_info_from_values
+                0x080076e0       0x48 /tmp/ccV3kxCb.o
+                0x080076e0                mbedtls_cipher_info_from_values
+ .text.mbedtls_cipher_free
+                0x08007728       0x30 /tmp/ccV3kxCb.o
+                0x08007728                mbedtls_cipher_free
+ .text.mbedtls_cipher_setup
+                0x08007758       0x40 /tmp/ccV3kxCb.o
+                0x08007758                mbedtls_cipher_setup
+ .text.mbedtls_cipher_setkey
+                0x08007798       0x74 /tmp/ccV3kxCb.o
+                0x08007798                mbedtls_cipher_setkey
+ .text.mbedtls_cipher_update
+                0x0800780c       0xe0 /tmp/ccV3kxCb.o
+                0x0800780c                mbedtls_cipher_update
+ .text.gcm_ctx_free
+                0x080078ec       0x14 /tmp/ccIwS5eJ.o
+ .text.gcm_ctx_alloc
+                0x08007900       0x18 /tmp/ccIwS5eJ.o
+ .text.gcm_aes_setkey_wrap
+                0x08007918        0xc /tmp/ccIwS5eJ.o
+ .text.chachapoly_ctx_free
+                0x08007924       0x14 /tmp/ccIwS5eJ.o
+ .text.chachapoly_ctx_alloc
+                0x08007938       0x18 /tmp/ccIwS5eJ.o
+ .text.chachapoly_setkey_wrap
+                0x08007950       0x1c /tmp/ccIwS5eJ.o
+ .text.chacha20_ctx_free
+                0x0800796c       0x14 /tmp/ccIwS5eJ.o
+ .text.chacha20_ctx_alloc
+                0x08007980       0x18 /tmp/ccIwS5eJ.o
+ .text.chacha20_setkey_wrap
+                0x08007998       0x1c /tmp/ccIwS5eJ.o
+ .text.chacha20_stream_wrap
+                0x080079b4       0x18 /tmp/ccIwS5eJ.o
+ .text.aes_ctx_free
+                0x080079cc       0x14 /tmp/ccIwS5eJ.o
+ .text.aes_ctx_alloc
+                0x080079e0       0x18 /tmp/ccIwS5eJ.o
+ .text.aes_setkey_dec_wrap
+                0x080079f8        0x4 /tmp/ccIwS5eJ.o
+ .text.aes_setkey_enc_wrap
+                0x080079fc        0x4 /tmp/ccIwS5eJ.o
+ .text.aes_crypt_ecb_wrap
+                0x08007a00        0x4 /tmp/ccIwS5eJ.o
+ .text.mbedtls_ct_memcmp
+                0x08007a04       0x28 /tmp/ccb6KEdB.o
+                0x08007a04                mbedtls_ct_memcmp
+ .text          0x08007a2c      0x378 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                0x08007a2c                __aeabi_drsub
+                0x08007a34                __aeabi_dsub
+                0x08007a34                __subdf3
+                0x08007a38                __adddf3
+                0x08007a38                __aeabi_dadd
+                0x08007cb0                __aeabi_ui2d
+                0x08007cb0                __floatunsidf
+                0x08007cd0                __floatsidf
+                0x08007cd0                __aeabi_i2d
+                0x08007cf4                __extendsfdf2
+                0x08007cf4                __aeabi_f2d
+                0x08007d38                __aeabi_ul2d
+                0x08007d38                __floatundidf
+                0x08007d48                __floatdidf
+                0x08007d48                __aeabi_l2d
+ .text          0x08007da4      0x424 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+                0x08007da4                __aeabi_dmul
+                0x08007da4                __muldf3
+                0x08007ff8                __aeabi_ddiv
+                0x08007ff8                __divdf3
+ .text          0x080081c8      0x110 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+                0x080081c8                __gtdf2
+                0x080081c8                __gedf2
+                0x080081d0                __ltdf2
+                0x080081d0                __ledf2
+                0x080081d8                __cmpdf2
+                0x080081d8                __eqdf2
+                0x080081d8                __nedf2
+                0x08008254                __aeabi_cdrcmple
+                0x08008264                __aeabi_cdcmple
+                0x08008264                __aeabi_cdcmpeq
+                0x08008274                __aeabi_dcmpeq
+                0x08008288                __aeabi_dcmplt
+                0x0800829c                __aeabi_dcmple
+                0x080082b0                __aeabi_dcmpge
+                0x080082c4                __aeabi_dcmpgt
+ .text          0x080082d8       0x40 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+                0x080082d8                __fixunsdfsi
+                0x080082d8                __aeabi_d2uiz
+ .text.memcpy   0x08008318       0x1c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+                0x08008318                memcpy
+                0x08008318                __aeabi_memcpy
+                0x08008318                __aeabi_memcpy4
+                0x08008318                __aeabi_memcpy8
+ .text.memset   0x08008334       0x10 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+                0x08008334                memset
+ .text.calloc   0x08008344       0x24 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+                0x08008344                calloc
+ .text.free     0x08008368       0x78 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+                0x08008368                __malloc_free
+                0x08008368                cfree
+                0x08008368                free
+ .text.__malloc_sbrk_aligned
+                0x080083e0       0x48 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+                0x080083e0                __malloc_sbrk_aligned
+ .text.__malloc_grow_chunk
+                0x08008428       0x40 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+                0x08008428                __malloc_grow_chunk
+ .text.malloc   0x08008468       0xa0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+                0x08008468                malloc
+                0x08008468                __malloc_malloc
+ .text.__retarget_lock_acquire_recursive
+                0x08008508        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+                0x08008508                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x0800850a        0x2 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+                0x0800850a                __retarget_lock_release_recursive
+ .text.memcmp   0x0800850c       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+                0x0800850c                memcmp
+ .text.sbrk     0x0800852c       0x44 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+                0x0800852c                sbrk
+ .text          0x08008570        0xc /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+                0x08008570                __aeabi_read_tp
+ *(.rodata*)
+ .rodata.report.str1.4
+                0x0800857c      0x354 /tmp/cc10kxaA.o
+                                  0x5 (size before relaxing)
+ .rodata.main.str1.4
+                0x080088d0      0x2f0 /tmp/cc10kxaA.o
+ .rodata.sizes  0x080088d0       0x24 /tmp/cc10kxaA.o
+ *fill*         0x080088f4        0x4 
+ .rodata        0x080088f8       0x28 build/opt32_lowsize/xof.o
+ .rodata.half_ones.3
+                0x08008920       0x20 /tmp/ccyEWqW8.o
+ .rodata.half_mod_L.4
+                0x08008940       0x20 /tmp/ccyEWqW8.o
+ .rodata.r.5    0x08008960       0x24 /tmp/ccyEWqW8.o
+ .rodata.b_comb_high
+                0x08008984      0x3c0 /tmp/ccyEWqW8.o
+ .rodata.b_comb_low
+                0x08008d44      0x3c0 /tmp/ccyEWqW8.o
+ .rodata.b_window
+                0x08009104      0x3c0 /tmp/ccyEWqW8.o
+ .rodata.L      0x080094c4       0x20 /tmp/ccyEWqW8.o
+ .rodata.lop_y  0x080094e4       0x28 /tmp/ccyEWqW8.o
+ .rodata.lop_x  0x0800950c       0x28 /tmp/ccyEWqW8.o
+ .rodata.D2     0x08009534       0x28 /tmp/ccyEWqW8.o
+ .rodata.d      0x0800955c       0x28 /tmp/ccyEWqW8.o
+ .rodata.sqrtm1
+                0x08009584       0x28 /tmp/ccyEWqW8.o
+ .rodata.fe_one
+                0x080095ac       0x28 /tmp/ccyEWqW8.o
+ *fill*         0x080095d4        0x4 
+ .rodata.K      0x080095d8      0x280 /tmp/ccqlFV3Z.o
+ .rodata.last4  0x08009858       0x20 /tmp/ccgE0LKH.o
+ .rodata.memset_func
+                0x08009878        0x4 /tmp/cc3lyA4U.o
+ .rodata.mbedtls_cipher_definitions
+                0x0800987c       0x48 /tmp/ccIwS5eJ.o
+                0x0800987c                mbedtls_cipher_definitions
+ .rodata.str1.4
+                0x080098c4       0x68 /tmp/ccIwS5eJ.o
+ .rodata.chachapoly_info
+                0x080098c4        0x8 /tmp/ccIwS5eJ.o
+ .rodata.chachapoly_base_info
+                0x080098cc       0x1c /tmp/ccIwS5eJ.o
+ .rodata.chacha20_info
+                0x080098e8        0x8 /tmp/ccIwS5eJ.o
+ .rodata.chacha20_base_info
+                0x080098f0       0x1c /tmp/ccIwS5eJ.o
+ .rodata.aes_256_gcm_info
+                0x0800990c        0x8 /tmp/ccIwS5eJ.o
+ .rodata.aes_192_gcm_info
+                0x08009914        0x8 /tmp/ccIwS5eJ.o
+ .rodata.aes_128_gcm_info
+                0x0800991c        0x8 /tmp/ccIwS5eJ.o
+ .rodata.gcm_aes_info
+                0x08009924       0x1c /tmp/ccIwS5eJ.o
+ .rodata.aes_256_ecb_info
+                0x08009940        0x8 /tmp/ccIwS5eJ.o
+ .rodata.aes_192_ecb_info
+                0x08009948        0x8 /tmp/ccIwS5eJ.o
+ .rodata.aes_128_ecb_info
+                0x08009950        0x8 /tmp/ccIwS5eJ.o
+ .rodata.aes_info
+                0x08009958       0x1c /tmp/ccIwS5eJ.o
+                0x08009974                        . = ALIGN (0x4)
+                0x08009974                        _sidata = LOADADDR (.data)
+
+.glue_7         0x08009974        0x0
+ .glue_7        0x08009974        0x0 linker stubs
+
+.glue_7t        0x08009974        0x0
+ .glue_7t       0x08009974        0x0 linker stubs
+
+.vfp11_veneer   0x08009974        0x0
+ .vfp11_veneer  0x08009974        0x0 linker stubs
+
+.v4_bx          0x08009974        0x0
+ .v4_bx         0x08009974        0x0 linker stubs
+
+.iplt           0x08009974        0x0
+ .iplt          0x08009974        0x0 /tmp/ccbozCzh.o
+
+.rel.dyn        0x08009974        0x0
+ .rel.iplt      0x08009974        0x0 /tmp/ccbozCzh.o
+
+.data           0x20000000       0x14 load address 0x08009974
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.mbedtls_cipher_base_lookup_table
+                0x20000000       0x10 /tmp/ccIwS5eJ.o
+                0x20000000                mbedtls_cipher_base_lookup_table
+ .data          0x20000010        0x4 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        _edata = .
+
+.igot.plt       0x20000014        0x0 load address 0x08009988
+ .igot.plt      0x20000014        0x0 /tmp/ccbozCzh.o
+
+.tbss           0x20000014        0x4 load address 0x08009988
+ .tbss          0x20000014        0x4 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+                0x20000014                errno
+
+.bss            0x20000018     0x3ae8 load address 0x08009988
+                0x20000018                        . = ALIGN (0x4)
+                0x20000018                        _sbss = .
+ *(.bss*)
+ .bss.xof_out   0x20000018       0x40 /tmp/cc10kxaA.o
+ .bss.kdf_in    0x20000058       0x80 /tmp/cc10kxaA.o
+ .bss.tbs       0x200000d8       0x66 /tmp/cc10kxaA.o
+ *fill*         0x2000013e        0x2 
+ .bss.sig       0x20000140       0x40 /tmp/cc10kxaA.o
+ .bss.shared    0x20000180       0x20 /tmp/cc10kxaA.o
+ .bss.peer_pk   0x200001a0       0x20 /tmp/cc10kxaA.o
+ .bss.eph_pk    0x200001c0       0x20 /tmp/cc10kxaA.o
+ .bss.eph_sk    0x200001e0       0x20 /tmp/cc10kxaA.o
+ .bss.seed      0x20000200       0x20 /tmp/cc10kxaA.o
+ .bss.id_pk     0x20000220       0x20 /tmp/cc10kxaA.o
+ .bss.id_sk     0x20000240       0x40 /tmp/cc10kxaA.o
+ .bss.cpc       0x20000280       0xe8 /tmp/cc10kxaA.o
+ .bss.gcm       0x20000368      0x180 /tmp/cc10kxaA.o
+ .bss.tag       0x200004e8       0x10 /tmp/cc10kxaA.o
+ .bss.rt        0x200004f8      0x100 /tmp/cc10kxaA.o
+ .bss.ct        0x200005f8      0x110 /tmp/cc10kxaA.o
+ .bss.pt        0x20000708      0x100 /tmp/cc10kxaA.o
+ .bss.ad        0x20000808        0xa /tmp/cc10kxaA.o
+ *fill*         0x20000812        0x2 
+ .bss.npub      0x20000814       0x10 /tmp/cc10kxaA.o
+ .bss.key       0x20000824       0x20 /tmp/cc10kxaA.o
+ .bss.failures  0x20000844        0x4 /tmp/cc10kxaA.o
+ .bss.ovh       0x20000848        0x4 /tmp/cc10kxaA.o
+ .bss.smp       0x2000084c      0xfa0 /tmp/cc10kxaA.o
+ .bss.hse_ok    0x200017ec        0x4 /tmp/cc10kxaA.o
+ .bss.sysclk_hz
+                0x200017f0        0x4 /tmp/cc10kxaA.o
+ .bss.lp        0x200017f4        0x4 /tmp/cc10kxaA.o
+ .bss.line      0x200017f8       0xc8 /tmp/cc10kxaA.o
+ .bss.aes_init_done
+                0x200018c0        0x4 /tmp/ccsUuLhD.o
+ .bss.round_constants
+                0x200018c4       0x28 /tmp/ccsUuLhD.o
+ .bss.RT3       0x200018ec      0x400 /tmp/ccsUuLhD.o
+ .bss.RT2       0x20001cec      0x400 /tmp/ccsUuLhD.o
+ .bss.RT1       0x200020ec      0x400 /tmp/ccsUuLhD.o
+ .bss.RT0       0x200024ec      0x400 /tmp/ccsUuLhD.o
+ .bss.RSb       0x200028ec      0x100 /tmp/ccsUuLhD.o
+ .bss.FT3       0x200029ec      0x400 /tmp/ccsUuLhD.o
+ .bss.FT2       0x20002dec      0x400 /tmp/ccsUuLhD.o
+ .bss.FT1       0x200031ec      0x400 /tmp/ccsUuLhD.o
+ .bss.FT0       0x200035ec      0x400 /tmp/ccsUuLhD.o
+ .bss.FSb       0x200039ec      0x100 /tmp/ccsUuLhD.o
+ .bss           0x20003aec        0xc /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+                0x20003aec                __malloc_sbrk_top
+                0x20003af0                __malloc_sbrk_start
+                0x20003af4                __malloc_free_list
+ .bss           0x20003af8        0x1 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+                0x20003af8                __lock___libc_recursive_mutex
+ *fill*         0x20003af9        0x3 
+ .bss           0x20003afc        0x4 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+                0x20003afc                __tls
+ *(COMMON)
+                0x20003b00                        . = ALIGN (0x4)
+                0x20003b00                        _ebss = .
+                0x20003b00                        . = ALIGN (0x8)
+                0x20003b00                        _end = .
+                [!provide]                        PROVIDE (end = .)
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x20003b00                        __heap_start = _end
+                0x2001c000                        __heap_end = (_estack - 0x4000)
+OUTPUT(build/opt32_lowsize/bench_f407.elf elf32-littlearm)
+LOAD linker stubs
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccbozCzh.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026       0x27 /tmp/cc10kxaA.o
+ .comment       0x00000026       0x27 /tmp/ccApjHYQ.o
+ .comment       0x00000026       0x27 /tmp/ccDMH2Pu.o
+ .comment       0x00000026       0x27 /tmp/ccfr83mX.o
+ .comment       0x00000026       0x27 /tmp/cc2AXJIJ.o
+ .comment       0x00000026       0x4e build/opt32_lowsize/xof.o
+ .comment       0x00000026       0x27 /tmp/ccyEWqW8.o
+ .comment       0x00000026       0x27 /tmp/ccqlFV3Z.o
+ .comment       0x00000026       0x27 /tmp/ccsUuLhD.o
+ .comment       0x00000026       0x27 /tmp/ccgE0LKH.o
+ .comment       0x00000026       0x27 /tmp/ccwiSQLE.o
+ .comment       0x00000026       0x27 /tmp/ccNg7LeB.o
+ .comment       0x00000026       0x27 /tmp/ccvqpryw.o
+ .comment       0x00000026       0x27 /tmp/cc3lyA4U.o
+ .comment       0x00000026       0x27 /tmp/ccV3kxCb.o
+ .comment       0x00000026       0x27 /tmp/ccIwS5eJ.o
+ .comment       0x00000026       0x27 /tmp/ccb6KEdB.o
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .comment       0x00000026       0x27 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x2e /tmp/ccbozCzh.o
+ .ARM.attributes
+                0x0000002e       0x2e /tmp/cc10kxaA.o
+ .ARM.attributes
+                0x0000005c       0x2e /tmp/ccApjHYQ.o
+ .ARM.attributes
+                0x0000008a       0x2e /tmp/ccDMH2Pu.o
+ .ARM.attributes
+                0x000000b8       0x2e /tmp/ccfr83mX.o
+ .ARM.attributes
+                0x000000e6       0x2e /tmp/cc2AXJIJ.o
+ .ARM.attributes
+                0x00000114       0x2e build/opt32_lowsize/xof.o
+ .ARM.attributes
+                0x00000142       0x2e /tmp/ccyEWqW8.o
+ .ARM.attributes
+                0x00000170       0x2e /tmp/ccqlFV3Z.o
+ .ARM.attributes
+                0x0000019e       0x2e /tmp/ccsUuLhD.o
+ .ARM.attributes
+                0x000001cc       0x2e /tmp/ccgE0LKH.o
+ .ARM.attributes
+                0x000001fa       0x2e /tmp/ccwiSQLE.o
+ .ARM.attributes
+                0x00000228       0x2e /tmp/ccNg7LeB.o
+ .ARM.attributes
+                0x00000256       0x2e /tmp/ccvqpryw.o
+ .ARM.attributes
+                0x00000284       0x2e /tmp/cc3lyA4U.o
+ .ARM.attributes
+                0x000002b2       0x2e /tmp/ccV3kxCb.o
+ .ARM.attributes
+                0x000002e0       0x2e /tmp/ccIwS5eJ.o
+ .ARM.attributes
+                0x0000030e       0x2e /tmp/ccb6KEdB.o
+ .ARM.attributes
+                0x0000033c       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x0000035a       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x00000378       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x00000396       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .ARM.attributes
+                0x000003b4       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .ARM.attributes
+                0x000003e6       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .ARM.attributes
+                0x00000418       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .ARM.attributes
+                0x0000044a       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .ARM.attributes
+                0x0000047c       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .ARM.attributes
+                0x000004ae       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .ARM.attributes
+                0x000004e0       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .ARM.attributes
+                0x00000512       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .ARM.attributes
+                0x00000544       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .ARM.attributes
+                0x00000576       0x1c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .ARM.attributes
+                0x00000592       0x32 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_line     0x00000000     0x117c
+ .debug_line    0x00000000      0x16f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_line    0x0000016f      0x184 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_line    0x000002f3       0xa6 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_line    0x00000399       0x5e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_line    0x000003f7       0xf9 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_line    0x000004f0       0xef /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_line    0x000005df      0x102 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_line    0x000006e1      0x1e5 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_line    0x000008c6      0x40a /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_line    0x00000cd0       0x6f /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .debug_line    0x00000d3f      0x103 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_line    0x00000e42       0xce /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_line    0x00000f10      0x117 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_line    0x00001027       0x4b /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_line    0x00001072      0x10a /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_line_str
+                0x00000000       0xdc
+ .debug_line_str
+                0x00000000       0xdc /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                                 0x99 (size before relaxing)
+ .debug_line_str
+                0x000000dc       0x99 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_line_str
+                0x000000dc       0x99 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_line_str
+                0x000000dc       0x99 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_line_str
+                0x000000dc       0x43 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+
+.debug_info     0x00000000     0x11d7
+ .debug_info    0x00000000       0xd3 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_info    0x000000d3       0x57 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_info    0x0000012a       0xdf /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_info    0x00000209       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_info    0x00000245      0x121 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_info    0x00000366       0xe0 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_info    0x00000446      0x120 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_info    0x00000566      0x255 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_info    0x000007bb      0x571 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_info    0x00000d2c       0x48 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .debug_info    0x00000d74      0x143 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_info    0x00000eb7       0xfd /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_info    0x00000fb4      0x119 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_info    0x000010cd       0x24 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_info    0x000010f1       0xe6 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_abbrev   0x00000000      0xa01
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_abbrev  0x00000028       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_abbrev  0x00000050       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_abbrev  0x00000078       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_abbrev  0x000000a0       0xc1 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_abbrev  0x00000161       0x9e /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_abbrev  0x000001ff       0xd8 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_abbrev  0x000002d7      0x182 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_abbrev  0x00000459      0x29c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_abbrev  0x000006f5       0x48 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .debug_abbrev  0x0000073d       0xce /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_abbrev  0x0000080b       0x90 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_abbrev  0x0000089b       0xbf /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_abbrev  0x0000095a       0x14 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_abbrev  0x0000096e       0x93 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_aranges  0x00000000      0x220
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_aranges
+                0x00000040       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_aranges
+                0x00000060       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_aranges
+                0x00000080       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_aranges
+                0x000000a0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_aranges
+                0x000000c0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_aranges
+                0x000000e0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_aranges
+                0x00000100       0x30 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_aranges
+                0x00000130       0x18 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .debug_aranges
+                0x00000148       0x58 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_aranges
+                0x000001a0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_aranges
+                0x000001c0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_aranges
+                0x000001e0       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_aranges
+                0x00000200       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_str      0x00000000      0xa4c
+ .debug_str     0x00000000      0xa4c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                                0x151 (size before relaxing)
+ .debug_str     0x00000a4c       0xd1 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_str     0x00000a4c      0x15a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_str     0x00000a4c       0xc0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_str     0x00000a4c      0x1d3 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_str     0x00000a4c      0x1bf /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_str     0x00000a4c      0x1fe /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_str     0x00000a4c      0x2bd /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_str     0x00000a4c      0x3c1 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_str     0x00000a4c      0x113 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_errno_errno.c.o)
+ .debug_str     0x00000a4c      0x222 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_str     0x00000a4c      0x1a8 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_str     0x00000a4c      0x1db /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_str     0x00000a4c       0x4f /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_str     0x00000a4c      0x1e8 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_frame    0x00000000      0x41c
+ .debug_frame   0x00000000       0xac /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x000000ac       0x50 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_frame   0x000000fc       0xc4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_frame   0x000001c0       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_frame   0x000001e4       0x28 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_frame   0x0000020c       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_frame   0x0000022c       0x2c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_frame   0x00000258       0x38 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_frame   0x00000290       0x6c /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_frame   0x000002fc       0x90 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_frame   0x0000038c       0x28 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_frame   0x000003b4       0x28 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_frame   0x000003dc       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_read_tp.S.o)
+ .debug_frame   0x000003fc       0x20 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_loclists
+                0x00000000      0x55e
+ .debug_loclists
+                0x00000000       0xad /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_loclists
+                0x000000ad       0x4d /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_loclists
+                0x000000fa       0x46 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_loclists
+                0x00000140       0xc8 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_loclists
+                0x00000208      0x22a /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_loclists
+                0x00000432       0xbf /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_loclists
+                0x000004f1       0x56 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_loclists
+                0x00000547       0x17 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
+
+.debug_rnglists
+                0x00000000      0x118
+ .debug_rnglists
+                0x00000000       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memcpy.c.o)
+ .debug_rnglists
+                0x00000013       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(memset.c.o)
+ .debug_rnglists
+                0x00000026       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-calloc.c.o)
+ .debug_rnglists
+                0x00000039       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-free.c.o)
+ .debug_rnglists
+                0x0000004c       0x56 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(nano-malloc-malloc.c.o)
+ .debug_rnglists
+                0x000000a2       0x3d /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_misc_lock.c.o)
+ .debug_rnglists
+                0x000000df       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_string_memcmp.c.o)
+ .debug_rnglists
+                0x000000f2       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_picosbrk.c.o)
+ .debug_rnglists
+                0x00000105       0x13 /usr/lib/picolibc/arm-none-eabi/lib/thumb/v7e-m/nofp/libc.a(libc_picolib_machine_arm_tls.c.o)
