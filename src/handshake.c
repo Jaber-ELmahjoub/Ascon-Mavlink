@@ -2,11 +2,19 @@
 /*
  * handshake.c -- authenticated per-mission session-key establishment.
  *
- * Two messages, each carrying a fresh random value, an ephemeral X25519
- * public key, and an Ed25519 signature over the transcript so far:
+ * Three messages (SIGMA-style). Each side signs the complete transcript,
+ * which contains the peer's fresh random value, under a role label:
  *
- *   ground  -> vehicle : nonce_G (16) || eph_pk_G (32) || sig_G (64)
- *   vehicle -> ground  : nonce_V (16) || eph_pk_V (32) || sig_V (64)
+ *   M1 ground  -> vehicle : nonce_G (16) || eph_pk_G (32)
+ *   M2 vehicle -> ground  : nonce_V (16) || eph_pk_V (32) || Sign_V("AMHS-V" || TH)
+ *   M3 ground  -> vehicle : Sign_G("AMHS-G" || TH)
+ *
+ *   TH = nonce_G || eph_pk_G || nonce_V || eph_pk_V
+ *
+ * Because sig_G covers nonce_V, chosen afresh by the vehicle in this run, a
+ * recorded M1/M3 pair from an earlier run cannot be replayed to open a new
+ * vehicle session (injective agreement, query Q5 of the ProVerif model).
+ * Each side still computes exactly one signature and one verification.
  *
  * Both sides then compute the X25519 shared secret and derive 40 bytes with
  * Ascon-XOF128 over (shared secret || full transcript):
@@ -16,10 +24,11 @@
  *   bytes 32..39  session identifier
  *
  * Separate directional keys mean the two endpoints never operate under the
- * same key, so their independently restarting counters cannot collide, and a
- * verifying tag identifies the sender rather than merely proving possession
- * of a shared secret. The ephemeral private key and the raw shared secret are
- * wiped immediately after derivation, giving forward secrecy.
+ * same key, so their independently restarting counters cannot collide. The
+ * ephemeral private key and the raw shared secret are wiped immediately after
+ * derivation, giving forward secrecy. The proxy runs this exchange once,
+ * before the data path starts, and then closes the handshake socket: a
+ * handshake message arriving during an active session is never processed.
  */
 #include <string.h>
 #include <stdio.h>
@@ -40,7 +49,21 @@ int crypto_hash(unsigned char *out, const unsigned char *in,
 #define HS_NONCE   16
 #define HS_PK      32
 #define HS_SIG     64
-#define HS_MSGLEN  (HS_NONCE + HS_PK + HS_SIG)
+#define HS_LABEL    6
+#define HS_M1LEN   (HS_NONCE + HS_PK)
+#define HS_M2LEN   (HS_NONCE + HS_PK + HS_SIG)
+#define HS_M3LEN   (HS_SIG)
+#define HS_THLEN   (2 * (HS_NONCE + HS_PK))
+
+static const uint8_t LABEL_G[HS_LABEL] = { 'A','M','H','S','-','G' };
+static const uint8_t LABEL_V[HS_LABEL] = { 'A','M','H','S','-','V' };
+
+/* signed content: role label || transcript */
+static void labelled(uint8_t out[HS_LABEL + HS_THLEN], const uint8_t label[HS_LABEL],
+                     const uint8_t th[HS_THLEN]) {
+    memcpy(out, label, HS_LABEL);
+    memcpy(out + HS_LABEL, th, HS_THLEN);
+}
 
 static int random_bytes(uint8_t *buf, size_t n) {
     FILE *f = fopen("/dev/urandom", "rb");
@@ -123,57 +146,68 @@ int am_handshake_run(int sock, am_role_t role,
                      am_session_t *out, int timeout_ms)
 {
     uint8_t eph_sk[32], eph_pk[32], my_nonce[HS_NONCE];
-    uint8_t mine[HS_MSGLEN], theirs[HS_MSGLEN];
-    uint8_t transcript[2 * (HS_NONCE + HS_PK)];
+    uint8_t m1[HS_M1LEN], m2[HS_M2LEN], m3[HS_M3LEN];
+    uint8_t th[HS_THLEN], signed_msg[HS_LABEL + HS_THLEN];
     uint8_t shared[32], material[40];
+    const uint8_t *peer_eph;
     int rc = -1;
 
     if (random_bytes(eph_sk, sizeof eph_sk) != 0) return -1;
     if (random_bytes(my_nonce, sizeof my_nonce) != 0) return -1;
     crypto_x25519_public_key(eph_pk, eph_sk);
 
-    memcpy(mine, my_nonce, HS_NONCE);
-    memcpy(mine + HS_NONCE, eph_pk, HS_PK);
-
-    /* The ground station speaks first; the vehicle answers. Both sign the
-       transcript in the same canonical order (ground fields, then vehicle),
-       so each side verifies exactly the bytes the other signed. */
     if (role == AM_ROLE_GROUND) {
-        crypto_ed25519_sign(mine + HS_NONCE + HS_PK, identity_sk,
-                            mine, HS_NONCE + HS_PK);
-        if (send_until_reply(sock, mine, HS_MSGLEN, theirs, HS_MSGLEN,
+        /* M1: fresh nonce and ephemeral key; authenticated later by M3 */
+        memcpy(m1, my_nonce, HS_NONCE);
+        memcpy(m1 + HS_NONCE, eph_pk, HS_PK);
+        if (send_until_reply(sock, m1, HS_M1LEN, m2, HS_M2LEN,
                              timeout_ms) != 0) goto done;
-        memcpy(transcript, mine, HS_NONCE + HS_PK);
-        memcpy(transcript + HS_NONCE + HS_PK, theirs, HS_NONCE + HS_PK);
-        if (crypto_ed25519_check(theirs + HS_NONCE + HS_PK, peer_identity_pk,
-                                 transcript, sizeof transcript) != 0)
+        memcpy(th, m1, HS_M1LEN);
+        memcpy(th + HS_M1LEN, m2, HS_NONCE + HS_PK);
+        labelled(signed_msg, LABEL_V, th);
+        if (crypto_ed25519_check(m2 + HS_NONCE + HS_PK, peer_identity_pk,
+                                 signed_msg, sizeof signed_msg) != 0)
             goto done;                                   /* forged or tampered */
-    } else {
-        if (wait_for_first(sock, theirs, HS_MSGLEN, timeout_ms) != 0) goto done;
-        if (crypto_ed25519_check(theirs + HS_NONCE + HS_PK, peer_identity_pk,
-                                 theirs, HS_NONCE + HS_PK) != 0)
-            goto done;
-        memcpy(transcript, theirs, HS_NONCE + HS_PK);
-        memcpy(transcript + HS_NONCE + HS_PK, mine, HS_NONCE + HS_PK);
-        crypto_ed25519_sign(mine + HS_NONCE + HS_PK, identity_sk,
-                            transcript, sizeof transcript);
-        /* The responder answers repeatedly for a short while, because its reply
-           may be lost while the initiator is still retransmitting. */
+        /* M3: the ground signature covers the vehicle's fresh nonce */
+        labelled(signed_msg, LABEL_G, th);
+        crypto_ed25519_sign(m3, identity_sk, signed_msg, sizeof signed_msg);
+        /* M3 may be lost; repeat it briefly. Key confirmation follows anyway
+           with the first protected frame in each direction. */
         for (int i = 0; i < 4; i++) {
-    send_all(sock, mine, HS_MSGLEN);
-    struct timespec gap = { 0, 50 * 1000 * 1000 };   /* 50 ms */
-    nanosleep(&gap, NULL);
-}
+            send_all(sock, m3, HS_M3LEN);
+            struct timespec gap = { 0, 50 * 1000 * 1000 };   /* 50 ms */
+            nanosleep(&gap, NULL);
+        }
+        peer_eph = m2 + HS_NONCE;
+    } else {
+        if (wait_for_first(sock, m1, HS_M1LEN, timeout_ms) != 0) goto done;
+        memcpy(th, m1, HS_M1LEN);
+        memcpy(th + HS_M1LEN, my_nonce, HS_NONCE);
+        memcpy(th + HS_M1LEN + HS_NONCE, eph_pk, HS_PK);
+        memcpy(m2, my_nonce, HS_NONCE);
+        memcpy(m2 + HS_NONCE, eph_pk, HS_PK);
+        labelled(signed_msg, LABEL_V, th);
+        crypto_ed25519_sign(m2 + HS_NONCE + HS_PK, identity_sk,
+                            signed_msg, sizeof signed_msg);
+        /* resend M2 until a 64-byte M3 arrives; retransmitted copies of M1
+           have a different length and are ignored */
+        if (send_until_reply(sock, m2, HS_M2LEN, m3, HS_M3LEN,
+                             timeout_ms) != 0) goto done;
+        labelled(signed_msg, LABEL_G, th);
+        if (crypto_ed25519_check(m3, peer_identity_pk,
+                                 signed_msg, sizeof signed_msg) != 0)
+            goto done;                       /* replayed, forged or tampered */
+        peer_eph = m1 + HS_NONCE;
     }
 
-    crypto_x25519(shared, eph_sk, theirs + HS_NONCE);
+    crypto_x25519(shared, eph_sk, peer_eph);
 
     /* derive 40 bytes: uplink key || downlink key || session identifier */
     {
-        uint8_t input[32 + sizeof transcript];
+        uint8_t input[32 + HS_THLEN];
         uint8_t xof[64];
         memcpy(input, shared, 32);
-        memcpy(input + 32, transcript, sizeof transcript);
+        memcpy(input + 32, th, HS_THLEN);
         crypto_hash(xof, input, sizeof input);
         memcpy(material, xof, sizeof material);
         crypto_wipe(input, sizeof input);

@@ -30,6 +30,15 @@
 #define AM_MAX_DGRAM   2048
 #define AM_OVERHEAD    (AM_NONCELEN + AM_TAGLEN)   /* 32 bytes per frame     */
 
+/* Compact wire format for bandwidth-limited serial radios: only the low 32
+   bits of the counter are transmitted. The receiver rebuilds the full 128-bit
+   nonce from the peer's device identifier and its replay window; a wrong
+   reconstruction changes the nonce and therefore fails tag verification.
+
+     hdr (10) || ctr_lo (4) || ciphertext || tag (16)      -> 20 bytes/frame */
+#define AM_CTRLO_LEN    4
+#define AM_OVERHEAD_C  (AM_CTRLO_LEN + AM_TAGLEN)   /* 20 bytes per frame     */
+
 /* Anti-replay: high-water mark plus a bitmap of recently accepted counters,
    so reordering and duplication on a lossy radio link are tolerated while
    every replayed frame is still rejected (the IPsec ESP construction). */
@@ -68,6 +77,14 @@ long am_protect_frame(const uint8_t *frame, size_t frame_len,
 long am_unprotect_frame(const uint8_t *dgram, size_t dgram_len,
                         const uint8_t *key, am_replay_t *replay,
                         uint8_t *out, size_t out_cap);
+
+/* Compact variant (20-byte overhead); same semantics and return codes. */
+long am_protect_frame_c(const uint8_t *frame, size_t frame_len,
+                        const uint8_t *key, uint64_t device_id, uint64_t counter,
+                        uint8_t *out, size_t out_cap);
+long am_unprotect_frame_c(const uint8_t *dgram, size_t dgram_len,
+                          const uint8_t *key, uint64_t peer_device_id,
+                          am_replay_t *replay, uint8_t *out, size_t out_cap);
 
 /* --- MAVLink v2 framing -------------------------------------------------- */
 /* Length of the MAVLink v2 frame beginning at buf, or 0 if incomplete. */

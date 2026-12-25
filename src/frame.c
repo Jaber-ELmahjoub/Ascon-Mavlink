@@ -99,6 +99,69 @@ long am_unprotect_frame(const uint8_t *dgram, size_t dgram_len,
     return (long)(AM_MAV_HDR + mlen);
 }
 
+/* ------------------------------------------------ compact (20-byte) form */
+static void put_le32(uint8_t *p, uint32_t v) {
+    for (int i = 0; i < 4; i++) p[i] = (uint8_t)(v >> (8 * i));
+}
+static uint32_t get_le32(const uint8_t *p) {
+    return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 |
+           (uint32_t)p[3] << 24;
+}
+
+long am_protect_frame_c(const uint8_t *frame, size_t frame_len,
+                        const uint8_t *key, uint64_t device_id, uint64_t counter,
+                        uint8_t *out, size_t out_cap) {
+    if (frame_len < AM_MAV_HDR) return -1;
+    size_t body = frame_len - AM_MAV_HDR;
+    if (out_cap < AM_MAV_HDR + AM_CTRLO_LEN + body + AM_TAGLEN) return -1;
+    uint8_t nonce[AM_NONCELEN];
+    put_le64(nonce, device_id);
+    put_le64(nonce + 8, counter);
+
+    memcpy(out, frame, AM_MAV_HDR);
+    put_le32(out + AM_MAV_HDR, (uint32_t)counter);        /* low 32 bits only */
+    unsigned long long clen = 0;
+    if (crypto_aead_encrypt(out + AM_MAV_HDR + AM_CTRLO_LEN, &clen,
+                            frame + AM_MAV_HDR, body, frame, AM_MAV_HDR,
+                            NULL, nonce, key) != 0)
+        return -1;
+    return (long)(AM_MAV_HDR + AM_CTRLO_LEN + clen);
+}
+
+/* Full counter closest to the receiver's highest accepted value. */
+static uint64_t rebuild_counter(const am_replay_t *r, uint32_t lo) {
+    if (!r->primed) return lo;
+    uint64_t h = r->highest;
+    uint64_t c = (h & ~(uint64_t)0xFFFFFFFFu) | lo;
+    if (c + 0x80000000u < h) c += (uint64_t)1 << 32;          /* wrapped forward */
+    else if (c > h + 0x80000000u && c >= ((uint64_t)1 << 32))
+        c -= (uint64_t)1 << 32;                                /* late frame */
+    return c;
+}
+
+long am_unprotect_frame_c(const uint8_t *dgram, size_t dgram_len,
+                          const uint8_t *key, uint64_t peer_device_id,
+                          am_replay_t *replay, uint8_t *out, size_t out_cap) {
+    if (dgram_len < AM_MAV_HDR + AM_CTRLO_LEN + AM_TAGLEN) return -1;
+    const uint8_t *hdr = dgram;
+    const uint8_t *ct  = dgram + AM_MAV_HDR + AM_CTRLO_LEN;
+    size_t clen = dgram_len - AM_MAV_HDR - AM_CTRLO_LEN;
+    if (out_cap < AM_MAV_HDR + clen) return -1;
+
+    uint64_t counter = rebuild_counter(replay, get_le32(dgram + AM_MAV_HDR));
+    uint8_t nonce[AM_NONCELEN];
+    put_le64(nonce, peer_device_id);
+    put_le64(nonce + 8, counter);
+
+    unsigned long long mlen = 0;
+    if (crypto_aead_decrypt(out + AM_MAV_HDR, &mlen, NULL, ct, clen,
+                            hdr, AM_MAV_HDR, nonce, key) != 0)
+        return -1;
+    if (!am_replay_check_and_update(replay, counter)) return -2;
+    memcpy(out, hdr, AM_MAV_HDR);
+    return (long)(AM_MAV_HDR + mlen);
+}
+
 /* -------------------------------------------------------------- framing */
 size_t am_mav_frame_len(const uint8_t *buf, size_t avail) {
     if (avail < 1 || buf[0] != AM_MAV_MAGIC) return 0;

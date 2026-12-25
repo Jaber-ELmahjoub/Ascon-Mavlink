@@ -48,6 +48,24 @@ Then create the long-term identity keys, once per drone/GCS pair:
 Copy `vehicle.pub` to the ground station and `ground.pub` to the vehicle over a
 trusted local channel. The `.key` files never leave the machine that made them.
 
+## Revision (resubmission) additions
+
+* **Three-message handshake** (`src/handshake.c`): the ground signature now
+  covers the vehicle's fresh nonce, so recorded handshake messages cannot be
+  replayed into a new session (ProVerif query Q5 holds). `make test` includes an
+  attack test that records M1/M3 from a genuine run and replays them.
+  Re-verify with `proverif formal/ascon_mavlink_handshake.pv | grep RESULT`;
+  the previous two-message model is kept as `formal/ascon_mavlink_handshake_v1.pv`.
+* **Compact 20-byte wire format** (`--compact-nonce --peer-id <peer --id>`):
+  only the low 32 bits of the counter are transmitted.
+* **Bandwidth-limited link evaluation** (`test/link_eval.py`): runs the real
+  proxies through a user-space 57,600-baud serial-link emulator and reports
+  loss, latency percentiles, jitter and goodput for the unprotected, 32-byte
+  and 20-byte formats (`python3 test/link_eval.py --sweep > results_link.csv`;
+  results of the paper in `test/results_link.csv`).
+* **Handshake cost** (`benchmarks/cortex-m4/run_handshake.sh`): regenerates
+  Table III for the three-message handshake.
+
 ## Running the proxies
 
 Ground station:

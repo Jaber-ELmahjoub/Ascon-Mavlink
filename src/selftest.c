@@ -3,6 +3,7 @@
  *
  *   1. handshake: both sides derive identical keys
  *   2. handshake: a forged signature is rejected
+ *   2b. handshake: replaying a recorded M1/M3 cannot open a vehicle session
  *   3. directional keys differ (the nonce-collision fix)
  *   4. round trip: protect -> unprotect recovers the frame exactly
  *   5. tampering the ciphertext fails tag verification
@@ -17,6 +18,8 @@
 #include <unistd.h>
 #include <sys/socket.h>
 #include <pthread.h>
+#include <poll.h>
+#include <time.h>
 #include "ascon_mavlink.h"
 
 void am_session_keys(const am_session_t *s, am_role_t role,
@@ -50,6 +53,45 @@ static int run_handshake(struct hs_arg *g, struct hs_arg *v) {
     pthread_join(tg, NULL); pthread_join(tv, NULL);
     close(sv[0]); close(sv[1]);
     return 0;
+}
+
+
+/* ---------------------------------------------- recording relay (attacker) */
+struct relay { int a, b; uint8_t m1[48]; uint8_t m3[64]; int got1, got3; };
+static void *relay_thread(void *p) {
+    struct relay *r = p;
+    uint8_t buf[256];
+    struct pollfd fds[2] = { { .fd = r->a, .events = POLLIN }, { .fd = r->b, .events = POLLIN } };
+    for (int idle = 0; idle < 20; ) {                 /* stop after ~2 s idle */
+        int n = poll(fds, 2, 100);
+        if (n <= 0) { idle++; continue; }
+        idle = 0;
+        if (fds[0].revents & POLLIN) {                /* ground -> vehicle */
+            ssize_t k = recv(r->a, buf, sizeof buf, 0);
+            if (k == 48 && !r->got1) { memcpy(r->m1, buf, 48); r->got1 = 1; }
+            if (k == 64 && !r->got3) { memcpy(r->m3, buf, 64); r->got3 = 1; }
+            if (k > 0) send(r->b, buf, (size_t)k, 0);
+        }
+        if (fds[1].revents & POLLIN) {                /* vehicle -> ground */
+            ssize_t k = recv(r->b, buf, sizeof buf, 0);
+            if (k > 0) send(r->a, buf, (size_t)k, 0);
+        }
+    }
+    return NULL;
+}
+
+/* replays a recorded M1, discards the vehicle's fresh M2, replays the old M3 */
+struct replayer { int sock; const uint8_t *m1, *m3; };
+static void *replayer_thread(void *p) {
+    struct replayer *r = p;
+    uint8_t buf[256];
+    send(r->sock, r->m1, 48, 0);
+    struct pollfd f = { .fd = r->sock, .events = POLLIN };
+    for (int i = 0; i < 30; i++) {                    /* answer each M2 with old M3 */
+        if (poll(&f, 1, 100) > 0 && recv(r->sock, buf, sizeof buf, 0) > 0)
+            send(r->sock, r->m3, 64, 0);
+    }
+    return NULL;
 }
 
 /* build a plausible MAVLink v2 frame with the given payload length */
@@ -96,6 +138,41 @@ int main(void) {
     g2.role = AM_ROLE_GROUND; v2.role = AM_ROLE_VEHICLE;
     run_handshake(&g2, &v2);
     check("handshake with a forged identity is rejected", v2.rc != 0);
+
+    /* replay of a recorded run: an attacker relays one genuine handshake,
+       keeps M1 and M3, and later replays them to a fresh vehicle session */
+    {
+        int gs[2], vs[2];
+        socketpair(AF_UNIX, SOCK_DGRAM, 0, gs);
+        socketpair(AF_UNIX, SOCK_DGRAM, 0, vs);
+        struct hs_arg g3 = {0}, v3 = {0};
+        memcpy(g3.sk, g.sk, 64); memcpy(g3.peer_pk, v_pk, 32);
+        memcpy(v3.sk, v.sk, 64); memcpy(v3.peer_pk, g_pk, 32);
+        g3.role = AM_ROLE_GROUND; v3.role = AM_ROLE_VEHICLE;
+        g3.sock = gs[0]; v3.sock = vs[0];
+        struct relay rl = { .a = gs[1], .b = vs[1] };
+        pthread_t tg, tv, tr;
+        pthread_create(&tr, NULL, relay_thread, &rl);
+        pthread_create(&tg, NULL, hs_thread, &g3);
+        pthread_create(&tv, NULL, hs_thread, &v3);
+        pthread_join(tg, NULL); pthread_join(tv, NULL); pthread_join(tr, NULL);
+        check("relayed handshake completes (attacker records M1, M3)",
+              g3.rc == 0 && v3.rc == 0 && rl.got1 && rl.got3);
+
+        int ps[2];
+        socketpair(AF_UNIX, SOCK_DGRAM, 0, ps);
+        struct hs_arg v4 = {0};
+        memcpy(v4.sk, v.sk, 64); memcpy(v4.peer_pk, g_pk, 32);
+        v4.role = AM_ROLE_VEHICLE; v4.sock = ps[0];
+        struct replayer rp4 = { .sock = ps[1], .m1 = rl.m1, .m3 = rl.m3 };
+        pthread_t tp;
+        pthread_create(&tp, NULL, replayer_thread, &rp4);
+        v4.rc = am_handshake_run(v4.sock, v4.role, v4.sk, v4.peer_pk, &v4.out, 3000);
+        pthread_join(tp, NULL);
+        check("replayed M1/M3 cannot open a new vehicle session", v4.rc != 0);
+        close(gs[0]); close(gs[1]); close(vs[0]); close(vs[1]);
+        close(ps[0]); close(ps[1]);
+    }
 
     /* --- per-frame protection -------------------------------------------- */
     const uint8_t *gs_send, *gs_recv, *v_send, *v_recv;
@@ -171,6 +248,29 @@ int main(void) {
         }
         check("three frames in one datagram are split correctly",
               count == 3 && off == total);
+    }
+
+    /* --- compact 20-byte variant ------------------------------------------ */
+    {
+        am_replay_t rc; am_replay_init(&rc);
+        long w = am_protect_frame_c(frame, flen, gs_send, 42, 5, wire, sizeof wire);
+        check("compact: protect produces frame length + 20 bytes",
+              w == (long)flen + AM_OVERHEAD_C);
+        long b = am_unprotect_frame_c(wire, (size_t)w, v_recv, 42, &rc, back, sizeof back);
+        check("compact: round trip recovers the frame exactly",
+              b == (long)flen && memcmp(back, frame, flen) == 0);
+        check("compact: replayed frame is rejected",
+              am_unprotect_frame_c(wire, (size_t)w, v_recv, 42, &rc, back, sizeof back) == -2);
+        check("compact: wrong peer device id fails the tag",
+              am_unprotect_frame_c(wire, (size_t)w, v_recv, 43, &rc, back, sizeof back) == -1);
+        /* counter crossing a 2^32 boundary is rebuilt correctly */
+        am_replay_t rw; am_replay_init(&rw);
+        uint64_t c0 = 0xFFFFFFF0ull, ok = 1;
+        for (uint64_t c = c0; c < c0 + 40; c++) {
+            long ww = am_protect_frame_c(frame, flen, gs_send, 42, c, wire, sizeof wire);
+            if (am_unprotect_frame_c(wire, (size_t)ww, v_recv, 42, &rw, back, sizeof back) != (long)flen) ok = 0;
+        }
+        check("compact: counter rebuilt across a 2^32 boundary", ok && rw.highest == c0 + 39);
     }
 
     printf("\n%d passed, %d failed\n", passed, failed);

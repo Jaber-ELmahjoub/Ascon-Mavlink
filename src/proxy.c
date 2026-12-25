@@ -75,6 +75,8 @@ int main(int argc, char **argv) {
     const char *identity_s = NULL, *peer_identity_s = NULL, *hs_peer_s = NULL;
     int plain_listen = 0, cipher_listen = 0, hs_listen = 0;
     uint64_t device_id = 1;
+    uint64_t peer_device_id = 0;
+    int compact = 0, have_peer_id = 0;
     int verbose = 0;
 
     static struct option opts[] = {
@@ -89,6 +91,8 @@ int main(int argc, char **argv) {
         {"hs-listen",      required_argument, 0, 'H'},
         {"hs-peer",        required_argument, 0, 'h'},
         {"verbose",        no_argument,       0, 'v'},
+        {"compact-nonce",  no_argument,       0, 'c'},
+        {"peer-id",        required_argument, 0, 'I'},
         {0, 0, 0, 0}
     };
     int c, idx;
@@ -105,6 +109,8 @@ int main(int argc, char **argv) {
         case 'H': hs_listen = atoi(optarg); break;
         case 'h': hs_peer_s = optarg; break;
         case 'v': verbose = 1; break;
+        case 'c': compact = 1; break;
+        case 'I': peer_device_id = strtoull(optarg, NULL, 10); have_peer_id = 1; break;
         default: return 2;
         }
     }
@@ -130,6 +136,10 @@ int main(int argc, char **argv) {
     if (hs < 0) { perror("handshake socket"); return 1; }
     if (connect(hs, (struct sockaddr *)&hs_peer, sizeof hs_peer) < 0) {
         perror("handshake connect"); return 1;
+    }
+    if (compact && !have_peer_id) {
+        fprintf(stderr, "--compact-nonce needs --peer-id (the peer's --id)\n");
+        return 2;
     }
     am_session_t session;
     fprintf(stderr, "[%s] running handshake...\n", role_s);
@@ -195,8 +205,11 @@ int main(int argc, char **argv) {
             for (ssize_t off = 0; off < n; ) {
                 size_t flen = am_mav_frame_len(in + off, (size_t)(n - off));
                 if (flen == 0) { stats.unframed++; break; }
-                long w = am_protect_frame(in + off, flen, send_key,
-                                          device_id, counter++, out, sizeof out);
+                long w = compact
+                    ? am_protect_frame_c(in + off, flen, send_key,
+                                         device_id, counter++, out, sizeof out)
+                    : am_protect_frame(in + off, flen, send_key,
+                                       device_id, counter++, out, sizeof out);
                 if (w > 0 && cipher_known) {
                     sendto(sc, out, (size_t)w, 0,
                            (struct sockaddr *)&cipher_peer, sizeof cipher_peer);
@@ -215,8 +228,11 @@ int main(int argc, char **argv) {
             struct sockaddr_in from; socklen_t flen_ = sizeof from;
             ssize_t n = recvfrom(sc, in, sizeof in, 0,
                                  (struct sockaddr *)&from, &flen_);
-            long w = am_unprotect_frame(in, (size_t)n, recv_key, &replay,
-                                        out, sizeof out);
+            long w = compact
+                ? am_unprotect_frame_c(in, (size_t)n, recv_key, peer_device_id,
+                                       &replay, out, sizeof out)
+                : am_unprotect_frame(in, (size_t)n, recv_key, &replay,
+                                     out, sizeof out);
             if (w > 0) {
                 /* only a frame that passed tag verification may update the
                    peer address, so a forged datagram cannot redirect traffic */

@@ -48,7 +48,7 @@ static uint32_t calibrate(void) {
 static uint8_t id_sk[64], id_pk[32];
 /* ephemeral session keys, regenerated every mission */
 static uint8_t eph_sk[32], eph_pk[32], peer_pk[32], shared[32];
-static uint8_t sig[64], transcript[96], session_key[16], xof_out[64];
+static uint8_t sig[64], transcript[128], session_key[16], xof_out[64];
 
 int main(void) {
     SYST_RVR = 0x00FFFFFF; SYST_CVR = 0; SYST_CSR = 5;
@@ -78,23 +78,24 @@ int main(void) {
     MEASURE("X25519 ephemeral public key           = ",
             crypto_x25519_public_key(eph_pk, eph_sk));
 
-    /* 3. sign the ephemeral public key with the identity key */
-    memcpy(transcript, eph_pk, 32);
-    MEASURE("Ed25519 sign ephemeral public key     = ",
-            crypto_ed25519_sign(sig, id_sk, transcript, 32));
+    /* 3. sign the labelled transcript ("AMHS-x" || N_G || E_G || N_V || E_V),
+          102 bytes, exactly as handshake.c does (one signature per side) */
+    memset(transcript, 0x55, 102);
+    MEASURE("Ed25519 sign labelled transcript      = ",
+            crypto_ed25519_sign(sig, id_sk, transcript, 102));
 
-    /* 4. verify the peer's signed ephemeral public key */
-    MEASURE("Ed25519 verify peer public key        = ",
-            crypto_ed25519_check(sig, id_pk, transcript, 32));
+    /* 4. verify the peer's signature over its labelled transcript */
+    MEASURE("Ed25519 verify peer signature         = ",
+            crypto_ed25519_check(sig, id_pk, transcript, 102));
 
     /* 5. ECDH shared secret */
     MEASURE("X25519 shared secret                  = ",
             crypto_x25519(shared, eph_sk, peer_pk));
 
     /* 6. derive the session key from secret + transcript */
+    /* input = shared secret (32) || transcript TH (96), as in handshake.c */
     memcpy(transcript, shared, 32);
-    memcpy(transcript + 32, eph_pk, 32);
-    memcpy(transcript + 64, peer_pk, 32);
+    memset(transcript + 32, 0x66, 96);
     MEASURE("Ascon-XOF128 session-key derivation   = ",
             crypto_hash(xof_out, transcript, sizeof transcript));
     memcpy(session_key, xof_out, 16);
