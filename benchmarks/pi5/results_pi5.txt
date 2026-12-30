@@ -1,0 +1,215 @@
+INFO,model,Raspberry Pi 5 Model B Rev 1.1
+INFO,kernel,6.18.65+rpt-rpi-2712
+INFO,os,Debian GNU/Linux 13 (trixie)
+INFO,governor_before,ondemand
+INFO,governor,performance
+INFO,temp_before,temp=51.0'C
+INFO,throttled_before,throttled=0x0
+INFO,label,default
+INFO,cpu,2
+INFO,core_ghz_start,2.400
+INFO,openssl,OpenSSL 3.5.10 1 Dec 2026
+INFO,openssl_armcap,(default)
+INFO,hwcap_aes,1
+INFO,hwcap_pmull,1
+INFO,hwcap_asimd,1
+INFO,compiler,gcc 14.2.0
+CSV,label,group,algorithm,implementation,operation,payload_bytes,batches,calls_per_batch,mean_ns,sd_ns,median_ns,min_ns,mean_cycles
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,9,101,2000,163.67,0.31,163.64,163.19,393
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,9,101,2000,164.70,0.62,164.32,163.92,395
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,9,101,2000,234.78,0.56,234.74,233.10,563
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,9,101,2000,241.15,0.52,240.99,240.45,579
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,9,101,2000,667.37,1.66,667.37,663.35,1602
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,9,101,2000,676.91,1.74,677.19,672.93,1625
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,9,101,2000,458.17,0.60,458.15,457.47,1100
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,9,101,2000,477.34,1.49,477.10,473.06,1146
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,9,101,2000,491.22,1.24,491.21,487.71,1179
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,9,101,2000,505.29,2.92,504.01,502.82,1213
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,12,101,2000,158.71,0.41,158.58,158.16,381
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,12,101,2000,159.46,0.35,159.36,158.81,383
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,12,101,2000,241.52,0.44,241.59,240.57,580
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,12,101,2000,244.60,0.47,244.55,243.92,587
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,12,101,2000,668.21,2.46,668.15,663.99,1604
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,12,101,2000,670.87,3.32,669.54,667.52,1610
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,12,101,2000,464.12,0.57,463.94,463.31,1114
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,12,101,2000,482.00,0.84,481.84,476.72,1157
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,12,101,2000,491.43,1.52,491.44,480.80,1179
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,12,101,2000,507.38,0.84,507.29,505.73,1218
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,22,101,2000,200.83,0.84,200.94,198.85,482
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,22,101,2000,199.58,0.27,199.52,199.32,479
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,22,101,2000,251.66,1.53,251.56,250.69,604
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,22,101,2000,266.78,0.51,266.83,265.69,640
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,22,101,2000,691.77,2.07,691.98,685.85,1660
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,22,101,2000,700.02,3.08,699.90,692.52,1680
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,22,101,2000,622.27,0.76,622.16,621.44,1493
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,22,101,2000,640.89,0.98,641.04,638.44,1538
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,22,101,2000,509.46,4.36,511.47,497.52,1223
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,22,101,2000,529.90,1.29,529.45,528.35,1272
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,28,101,2000,197.50,0.36,197.44,196.88,474
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,28,101,2000,196.87,0.56,197.02,194.01,472
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,28,101,2000,260.27,0.47,260.34,259.56,625
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,28,101,2000,278.55,0.41,278.32,277.75,669
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,28,101,2000,696.93,2.07,696.98,692.81,1673
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,28,101,2000,697.79,2.29,697.45,694.19,1675
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,28,101,2000,634.23,0.44,634.11,633.47,1522
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,28,101,2000,652.31,0.53,652.19,649.76,1566
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,28,101,2000,510.99,1.16,510.80,508.77,1226
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,28,101,2000,528.48,0.92,528.51,526.16,1268
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,33,101,2000,235.03,0.39,234.89,234.31,564
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,33,101,2000,235.80,0.28,235.74,235.31,566
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,33,101,2000,247.81,0.94,247.67,246.68,595
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,33,101,2000,261.48,0.33,261.38,260.93,628
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,33,101,2000,720.10,3.06,720.52,712.66,1728
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,33,101,2000,724.19,2.51,723.90,718.76,1738
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,33,101,2000,780.14,0.44,780.07,779.34,1872
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,33,101,2000,796.43,1.06,796.31,793.45,1911
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,33,101,2000,523.06,2.04,522.76,518.66,1255
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,33,101,2000,543.79,1.62,543.43,540.93,1305
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,52,101,2000,264.58,0.88,264.94,261.10,635
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,52,101,2000,264.80,0.32,264.69,264.49,636
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,52,101,2000,264.26,0.71,264.28,262.53,634
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,52,101,2000,280.45,0.31,280.32,280.14,673
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,52,101,2000,751.80,3.83,751.68,743.77,1804
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,52,101,2000,753.86,2.35,753.76,747.52,1809
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,52,101,2000,961.76,0.78,961.75,960.34,2308
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,52,101,2000,976.25,1.89,976.46,969.32,2343
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,52,101,2000,540.02,2.17,539.79,535.48,1296
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,52,101,2000,559.41,1.19,559.47,557.13,1343
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,64,101,2000,295.50,0.29,295.42,295.18,709
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,64,101,2000,293.06,0.32,292.94,292.71,703
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,64,101,2000,245.68,1.60,245.44,244.19,590
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,64,101,2000,260.42,0.31,260.31,260.19,625
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,64,101,2000,703.00,1.77,703.05,698.88,1687
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,64,101,2000,702.56,2.61,701.92,697.93,1686
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,64,101,2000,960.73,0.49,960.75,959.87,2306
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,64,101,2000,976.91,1.10,976.85,975.12,2345
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,64,101,2000,529.30,2.27,528.88,525.25,1270
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,64,101,2000,547.08,0.92,546.87,545.78,1313
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,128,101,2000,435.78,1.16,435.49,435.09,1046
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,128,101,2000,431.26,0.32,431.14,430.77,1035
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,128,101,2000,269.30,0.54,269.11,268.48,646
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,128,101,2000,286.85,0.45,286.68,286.42,688
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,128,101,2000,915.91,2.54,915.70,909.27,2198
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,128,101,2000,917.29,0.95,917.32,915.48,2202
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,128,101,2000,1635.30,1.23,1635.62,1632.58,3925
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,128,101,2000,1646.00,1.73,1645.80,1640.49,3950
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,128,101,2000,772.67,0.95,772.72,770.55,1854
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,128,101,2000,788.24,1.02,788.24,786.14,1892
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,encrypt,255,101,2000,688.11,0.74,687.86,687.37,1651
+CSV,default,aead,Ascon-AEAD128,ascon-c opt64,decrypt,255,101,2000,682.18,0.67,682.00,681.36,1637
+CSV,default,aead,AES-128-GCM,OpenSSL,encrypt,255,101,2000,367.65,0.44,367.57,366.84,882
+CSV,default,aead,AES-128-GCM,OpenSSL,decrypt,255,101,2000,384.77,0.56,384.68,384.25,923
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,encrypt,255,101,2000,1305.09,2.25,1304.91,1301.30,3132
+CSV,default,aead,ChaCha20-Poly1305,OpenSSL,decrypt,255,101,2000,1306.38,3.14,1306.68,1298.92,3135
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,255,101,2000,2999.88,2.16,2999.34,2997.54,7200
+CSV,default,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,255,101,2000,3006.72,3.11,3006.10,3001.94,7216
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,255,101,2000,1280.40,0.73,1280.43,1277.26,3073
+CSV,default,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,255,101,2000,1296.97,1.55,1296.90,1294.16,3113
+CSV,default,handshake,total,Monocypher + Ascon-XOF128,per_side,0,51,2000,440115.60,236.82,440104.60,439733.35,1056277
+INFO,core_ghz_end,2.400
+INFO,verification_failures,0
+INFO,label,armcap0
+INFO,cpu,2
+INFO,core_ghz_start,2.400
+INFO,openssl,OpenSSL 3.5.10 1 Dec 2026
+INFO,openssl_armcap,0
+INFO,hwcap_aes,1
+INFO,hwcap_pmull,1
+INFO,hwcap_asimd,1
+INFO,compiler,gcc 14.2.0
+CSV,label,group,algorithm,implementation,operation,payload_bytes,batches,calls_per_batch,mean_ns,sd_ns,median_ns,min_ns,mean_cycles
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,9,101,2000,164.05,1.95,163.85,162.64,394
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,9,101,2000,164.21,0.34,164.11,163.94,394
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,9,101,2000,565.83,0.88,565.93,564.44,1358
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,9,101,2000,572.97,1.32,573.26,569.21,1375
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,9,101,2000,663.08,1.57,663.01,659.19,1591
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,9,101,2000,673.71,1.29,673.88,671.06,1617
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,9,101,2000,458.78,0.72,458.91,457.59,1101
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,9,101,2000,477.52,1.38,477.31,475.67,1146
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,9,101,2000,486.22,1.58,486.44,477.34,1167
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,9,101,2000,502.82,0.86,502.72,500.54,1207
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,12,101,2000,158.79,1.31,159.18,153.94,381
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,12,101,2000,159.82,1.72,159.70,159.24,384
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,12,101,2000,571.29,0.52,571.37,570.48,1371
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,12,101,2000,579.21,1.91,579.09,576.08,1390
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,12,101,2000,666.54,1.86,666.48,661.28,1600
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,12,101,2000,670.53,1.47,670.22,668.15,1609
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,12,101,2000,463.20,0.46,463.02,462.69,1112
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,12,101,2000,482.62,0.70,482.48,480.92,1158
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,12,101,2000,488.90,0.89,488.80,487.33,1173
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,12,101,2000,506.02,1.04,505.78,504.24,1214
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,22,101,2000,201.16,0.55,200.95,200.23,483
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,22,101,2000,199.63,0.35,199.56,197.56,479
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,22,101,2000,716.42,1.65,716.17,715.24,1719
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,22,101,2000,726.28,1.15,726.14,724.30,1743
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,22,101,2000,691.87,1.76,692.09,686.96,1660
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,22,101,2000,693.71,1.63,693.50,690.03,1665
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,22,101,2000,622.46,1.01,622.26,621.18,1494
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,22,101,2000,641.70,1.02,641.98,639.43,1540
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,22,101,2000,508.00,0.84,508.00,505.52,1219
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,22,101,2000,527.22,0.66,527.22,525.12,1265
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,28,101,2000,197.65,1.54,197.56,197.06,474
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,28,101,2000,196.25,0.34,196.27,195.49,471
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,28,101,2000,724.99,1.35,725.24,722.90,1740
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,28,101,2000,736.08,0.90,736.15,731.18,1767
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,28,101,2000,702.03,2.15,702.25,695.85,1685
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,28,101,2000,697.40,1.86,697.68,692.81,1674
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,28,101,2000,632.30,0.53,632.10,631.66,1518
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,28,101,2000,651.28,0.55,651.18,649.48,1563
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,28,101,2000,507.21,0.58,507.09,506.25,1217
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,28,101,2000,525.82,1.85,525.90,521.92,1262
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,33,101,2000,234.96,0.31,234.93,234.06,564
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,33,101,2000,235.63,0.48,235.54,234.99,566
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,33,101,2000,857.62,0.64,857.73,856.37,2058
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,33,101,2000,874.31,1.64,874.20,869.22,2098
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,33,101,2000,719.20,2.58,719.19,713.98,1726
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,33,101,2000,717.22,2.86,716.68,713.35,1721
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,33,101,2000,786.78,0.66,786.79,784.06,1888
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,33,101,2000,797.34,2.02,797.21,792.57,1914
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,33,101,2000,524.75,1.13,524.58,521.80,1259
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,33,101,2000,541.69,0.77,541.68,539.99,1300
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,52,101,2000,265.60,0.35,265.50,264.70,637
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,52,101,2000,264.57,0.32,264.49,263.19,635
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,52,101,2000,1016.21,0.88,1016.18,1013.88,2439
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,52,101,2000,1035.46,1.34,1035.51,1032.07,2485
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,52,101,2000,748.34,2.70,747.73,742.10,1796
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,52,101,2000,749.29,3.00,749.32,743.37,1798
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,52,101,2000,959.54,0.79,959.60,957.57,2303
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,52,101,2000,978.30,1.38,978.44,969.46,2348
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,52,101,2000,539.90,1.06,539.80,538.16,1296
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,52,101,2000,559.28,0.86,559.32,557.23,1342
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,64,101,2000,295.50,0.33,295.39,294.96,709
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,64,101,2000,291.51,0.30,291.43,291.13,700
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,64,101,2000,1008.86,1.55,1008.68,1007.51,2421
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,64,101,2000,1025.45,1.49,1025.45,1023.06,2461
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,64,101,2000,701.56,1.79,701.17,698.43,1684
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,64,101,2000,701.82,1.82,701.89,696.90,1684
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,64,101,2000,959.15,0.67,959.18,958.07,2302
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,64,101,2000,976.60,0.84,976.72,972.28,2344
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,64,101,2000,520.74,1.82,520.58,515.92,1250
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,64,101,2000,543.44,1.03,543.32,541.93,1304
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,128,101,2000,435.59,0.41,435.44,435.09,1045
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,128,101,2000,431.30,0.37,431.17,430.86,1035
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,128,101,2000,1630.19,0.89,1630.29,1628.28,3912
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,128,101,2000,1643.71,1.55,1643.54,1640.58,3945
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,128,101,2000,916.65,3.22,915.64,911.53,2200
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,128,101,2000,918.35,1.47,918.29,915.36,2204
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,128,101,2000,1629.72,1.00,1629.73,1627.46,3911
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,128,101,2000,1646.01,1.95,1645.69,1644.15,3950
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,128,101,2000,771.41,0.67,771.43,769.88,1851
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,128,101,2000,787.68,0.90,787.68,785.61,1890
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,encrypt,255,101,2000,688.02,0.39,687.85,687.49,1651
+CSV,armcap0,aead,Ascon-AEAD128,ascon-c opt64,decrypt,255,101,2000,682.09,0.78,681.92,681.31,1637
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,encrypt,255,101,2000,2899.56,1.64,2899.26,2898.21,6959
+CSV,armcap0,aead,AES-128-GCM,OpenSSL,decrypt,255,101,2000,2912.79,1.56,2912.74,2910.43,6991
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,encrypt,255,101,2000,1421.68,2.77,1422.23,1415.43,3412
+CSV,armcap0,aead,ChaCha20-Poly1305,OpenSSL,decrypt,255,101,2000,1423.96,2.03,1423.53,1418.00,3418
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),encrypt,255,101,2000,2989.90,1.04,2989.74,2987.84,7176
+CSV,armcap0,aead,AES-128-GCM,Mbed TLS (portable C),decrypt,255,101,2000,3011.64,2.12,3011.99,3006.39,7228
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),encrypt,255,101,2000,1277.45,2.39,1277.21,1271.78,3066
+CSV,armcap0,aead,ChaCha20-Poly1305,Mbed TLS (portable C),decrypt,255,101,2000,1292.49,1.65,1292.34,1290.00,3102
+CSV,armcap0,handshake,total,Monocypher + Ascon-XOF128,per_side,0,51,2000,439451.80,103.06,439445.35,439181.50,1054684
+INFO,core_ghz_end,2.400
+INFO,verification_failures,0
+INFO,temp_after,temp=58.2'C
+INFO,throttled_after,throttled=0x0
